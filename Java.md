@@ -1,0 +1,1 @@
+Kha creates an Eclipse project that can be imported and started directly. The Java target makes use of Java2D to create 100% pure Java projects, which can also easily be embedded in other Java applications.
