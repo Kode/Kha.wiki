@@ -5,6 +5,7 @@ The documentation is contained in this very wiki:
 * [Getting Started](wiki/Getting Started)
 * [Tools](wiki/Tools)
 * [project.kha](wiki/project.kha)
-* [Apis](wiki/Apis)
+* [Api](http://kha.ktxsoftware.com/api)
+* [Api remarks](wiki/Apis)
 
 You might also be interested in reading about the [differences to OpenFL](wiki/OpenFL).
