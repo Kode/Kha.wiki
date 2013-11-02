@@ -1,0 +1,17 @@
+Our github page contains several example projects to get you started.
+
+The git urls are as follows:
+* [Blocks From Heaven](https://github.com/KTXSoftware/BlocksFromHeaven.git)
+* [Shader](https://github.com/KTXSoftware/Shader.git)
+* [Ploing](https://github.com/KTXSoftware/Ploing.git)
+* [TPlayer](https://github.com/KTXSoftware/TPlayer.git)
+* [Velvet Worm](https://github.com/KTXSoftware/VelvetWorm.git)
+
+git clone --recursive one of the projects - or if you want a fresh start, type:
+git clone --recursive https://github.com/KTXSoftware/Empty.git
+
+Navigate to the directory and execute Kha/Tools/hake/hake.exe flash (all native executables included in the projects are provided in three different flavors - call hake.exe, hake-osx or hake-linux respectively). This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call hake again with a different parameter to build your project for a different system. Currently supported parameters are:
+
+windows linux android windowsrt osx ios html5 flash wpf xna java psm dalvik
+
+If you are not building for html5 or flash, a separate system-build directory will be created inside the build subdirectory, containing the translated sources and a project for the native IDE of the target (Visual Studio, XCode, Code::Blocks or Eclipse respectively).
