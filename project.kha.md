@@ -55,7 +55,7 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 }
 ```
 
-Kha supports five different types of assets:
+All assets are identified using a [UUID](http://www.famkruithof.net/uuid/uuidgen). Kha supports five different types of assets:
 ### image
 For all kinds of images. You can provide images in jpeg, png, tga, bmp or gif format. All images are currently converted to png before actual use.
 ### sound
