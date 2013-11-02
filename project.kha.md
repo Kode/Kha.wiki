@@ -66,3 +66,5 @@ For large sound files in wav format which will be streamed at runtime. This is c
 For video files. These are currently not converted automatically.
 ### blob
 For binary blobs / everything else - provides a byte array at runtime.
+
+Assets are organized in rooms. Typically a room corresponds to a level in a game. A room can have a parent room - when a room is loaded, all assets of that room are loaded as well as all assets of all parents. Applications typically use just one room.
