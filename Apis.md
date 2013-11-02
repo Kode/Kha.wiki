@@ -1,4 +1,4 @@
-* [Game](Game)
-* [Loader](Loader)
-* [Painter](Painter)
-* [Scene](Scene)
+* [Game](Api Game)
+* [Loader](Api Loader)
+* [Painter](Api Painter)
+* [Scene](Api Scene)
