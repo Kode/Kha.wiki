@@ -7,4 +7,4 @@ The documentation is contained in this very wiki:
 * [project.kha](wiki/project.kha)
 * [Apis](wiki/Apis)
 
-You might also be interested in reading about the [differences to OpenFL](OpenFL).
+You might also be interested in reading about the [differences to OpenFL](wiki/OpenFL).
