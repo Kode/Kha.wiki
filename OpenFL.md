@@ -3,9 +3,9 @@ We try to provide a list of the primary differences to Kha (comments are welcome
 
 OpenFL is based on the Flash APIs. Kha is not concerned with those and instead provides a new API that makes sense for current hardware. But if you are used to Flash, OpenFL will be an easier environment for you.
 
-Kha supports more targets than OpenFL (like XNA, PlayStation Mobile or embedable standard Java and C#).
+Kha supports more targets than OpenFL (like XNA, PlayStation Mobile or embeddable standard Java and C#).
 
-Kha provides full 3D support on most targets using new and easy API and GLSL (with the problem remaining that Adobe's GLSL compiler is very buggy).
+Kha provides full 3D support on most targets using a new and easy API and GLSL (with the problem remaining that Adobe's GLSL compiler is not exactly mature - but we have some additional fixes compared to Adobe's latest version).
 
 OpenFL is better supported inside the Haxe community with lots of libraries that build on it. Kha is relatively new.
 
