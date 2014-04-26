@@ -10,6 +10,8 @@ The git urls are as follows:
 git clone --recursive one of the projects - or if you want a fresh start, type:
 git clone --recursive https://github.com/KTXSoftware/Empty.git
 
+A complete clone can take a while, because it contains the complete source history of all used libraries. You can omit the history by adding the --depth=1 parameter.
+
 Navigate to the directory and execute Kha/Tools/hake/hake.exe flash (all native executables included in the projects are provided in three different flavors - call hake.exe, hake-osx or hake-linux respectively). This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call hake again with a different parameter to build your project for a different system. Currently supported parameters are:
 
 windows linux android windowsrt osx ios html5 flash wpf xna java psm dalvik
