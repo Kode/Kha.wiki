@@ -7,5 +7,6 @@ The documentation is contained in this very wiki:
 * [project.kha](wiki/project.kha)
 * [Api](http://kha.ktxsoftware.com/api)
 * [Api remarks](wiki/Apis)
+* [Community](https://github.com/KTXSoftware/Kha/wiki/Community)
 
 You might also be interested in reading about the [differences to OpenFL](wiki/OpenFL).
