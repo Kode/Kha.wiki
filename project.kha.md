@@ -68,3 +68,15 @@ For video files. These are currently not converted automatically.
 For binary blobs / everything else - provides a byte array at runtime.
 
 Assets are organized in rooms. Typically a room corresponds to a level in a game. A room can have a parent room - when a room is loaded, all assets of that room are loaded as well as all assets of all parents. Applications typically use just one room.
+
+##Additional Sources
+
+Additional sources can be specified as such:
+```json
+"sources": 
+	[
+		"SomeLibraryFolder",
+		"AnotherLibrary/src"
+	]
+```
+_(Requires updated version of [hake](https://github.com/KTXSoftware/hake))._
