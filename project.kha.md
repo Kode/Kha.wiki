@@ -2,7 +2,7 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 
 ```json
 {
-	"format": 1,
+	"format": 2,
 	"game":
 	{
 		"name": "SML",
@@ -12,25 +12,21 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 	"assets":
 	[
 		{
-			"id": "a057c5a0-43e7-11e3-8f96-0800200c9a66",
 			"type": "image",
 			"file": "blockcoin.png",
 			"name": "blockcoin"
 		},
 		{
-			"id": "abf4cb60-43e7-11e3-8f96-0800200c9a66",
 			"type": "sound",
 			"file": "coin",
 			"name": "coin"
 		},
 		{
-			"id": "b2db9c10-43e7-11e3-8f96-0800200c9a66",
 			"type": "music",
-			"file": "level1",
-			"name": "level1"
+			"file": "music1",
+			"name": "music1"
 		},
 		{
-			"id": "ba2b19a0-43e7-11e3-8f96-0800200c9a66",
 			"type": "blob",
 			"file": "level.map",
 			"name": "level.map"
@@ -39,23 +35,22 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 	"rooms":
 	[
 		{
-			"id" : "c06ef390-43e7-11e3-8f96-0800200c9a66",
 			"name": "level1",
 			"parent": null,
 			"neighbours": [],
 			"assets":
 			[
-				"a057c5a0-43e7-11e3-8f96-0800200c9a66",
-				"abf4cb60-43e7-11e3-8f96-0800200c9a66",
-				"b2db9c10-43e7-11e3-8f96-0800200c9a66",
-				"ba2b19a0-43e7-11e3-8f96-0800200c9a66"
+				"blockcoin",
+				"coin",
+				"music1",
+				"level.map"
 			]
 		}
 	]
 }
 ```
 
-All assets are identified using a [UUID](http://www.famkruithof.net/uuid/uuidgen). Kha supports five different types of assets:
+Kha supports five different types of assets:
 ### image
 For all kinds of images. You can provide images in jpeg, png, tga, bmp or gif format. All images are currently converted to png before actual use.
 ### sound
@@ -79,4 +74,3 @@ Additional sources can be specified as such:
 		"AnotherLibrary/src"
 	]
 ```
-_(Requires updated version of [hake](https://github.com/KTXSoftware/hake))._
