@@ -1,4 +1,4 @@
-To use Kha you need [git](http://git-scm.com) and [node](http://nodejs.org).
+To use Kha you need [git](http://git-scm.com) and [node](http://nodejs.org) (v0.12.0+) .
 
 Our github page contains several example projects to get you started.
 
