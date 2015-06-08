@@ -1,2 +1,2 @@
-# Painter
-The Painter can be used to draw all kinds of graphics conveniently. It can also be used independently of the Scene and Sprite systems. All Painter methods are efficiently hardware accelerated where possible. When multiple graphics of the same kind are drawn successively, the graphics will be drawn in efficient batch operations.
+# Graphics2
+Graphics2 can be used to draw all kinds of 2D graphics conveniently. Graphics2 runs efficiently on modern GPUs, auto-batching draw-calls where possible.
