@@ -5,7 +5,7 @@ The documentation is contained in this very wiki:
 * [Getting Started](wiki/Getting Started)
 * [Tools](wiki/Tools)
 * [project.kha](wiki/project.kha)
-* [Api](http://kha.ktxsoftware.com/api)
+* [Api](http://api.kha.ktxsoftware.com/)
 * [Api remarks](wiki/Apis)
 * [Community](https://github.com/KTXSoftware/Kha/wiki/Community)
 
