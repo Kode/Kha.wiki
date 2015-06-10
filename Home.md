@@ -8,8 +8,7 @@ TODO LOGO
     * [[Setting-Up Your Development Environment (SublimeText 3)]]
     * [[Creating and Running and Packaging Your Project]]
       * [[Updating Your Kha Version|Updating Kha]]
-    * Working From Source
-      * [[Running Examples]]
+      * [[Examples]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Audio]]
