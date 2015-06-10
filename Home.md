@@ -3,8 +3,10 @@ TODO LOGO
   * **[[Wiki Style Guide]]**
   * **Developer's Guide**
     * [[Introduction]]
-      * [[Goals & Features]]
+      * [[Features]]
+      * [[Community]]
       * [[Games Built With Kha]]
+      * [[Engines using Kha]]
     * [[Setting-Up Your Development Environment (SublimeText 3)]]
     * [[Creating and Running and Packaging Your Project]]
       * [[Updating Your Kha Version|Updating Kha]]
