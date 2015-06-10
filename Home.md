@@ -1,15 +1,20 @@
 TODO LOGO
+Kha is a low level SDK for building games and media applications in a portable way, based on Haxe and GLSL.
+With Kha you can build applications and games that run with native performance in different target devices.
 
-   * **[[Wiki Style Guide]]**
+
+  * **[[Wiki Style Guide]]**
   * **Developer's Guide**
     * [[Introduction]]
       * [[Features]]
       * [[Community]]
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
+      * [[Differences to OpenFL|OpenFL]]
     * [[Setting-Up Your Development Environment (SublimeText 3)]]
     * [[Getting Started]]
       * [[Examples]]
+      * [[project.kha]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[APIs]]
