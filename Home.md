@@ -1,6 +1,6 @@
 TODO LOGO
 
-  * **[[Wiki Style Guide]]**
+   * **[[Wiki Style Guide]]**
   * **Developer's Guide**
     * [[Introduction]]
       * [[Features]]
@@ -12,11 +12,10 @@ TODO LOGO
       * [[Examples]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
-    * [[Audio]]
-    * [[Graphics]]
-    * [[Managing Your Assets]]
-    * [[Tools]]
+    * [[APIs]]
+      * [[Audio]]
+      * [[Graphics]]
+      * [[Managing Your Assets]]
+    * Tools
       * [[Kravur]]
     * [[Third Party Services]]
-      * [[AdMob in Kha]]
-      * [[Google Play Game Services in Kha]]
