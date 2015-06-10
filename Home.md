@@ -5,7 +5,6 @@ Kha is a low level SDK for building games and media applications in a portable w
 With Kha you can build applications and games that run with native performance in different target devices.
 
 
-  * **[[Wiki Style Guide]]**
   * **Developer's Guide**
     * [[Introduction]]
       * [[Features]]
