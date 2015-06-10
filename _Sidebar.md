@@ -1,20 +1,25 @@
 # Table of Contents
-  * **[[Wiki Style Guide]]**
   * **Developer's Guide**
     * [[Introduction]]
       * [[Features]]
       * [[Community]]
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
+      * [[Differences to OpenFL|OpenFL]]
     * [[Setting-Up Your Development Environment (SublimeText 3)]]
     * [[Getting Started]]
       * [[Examples]]
+      * [[project.kha]]
+      * [[Thrid Party Libraries|Libraries]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[APIs]]
-      * [[Audio]]
-      * [[Graphics]]
+      * [[Game|Api-Game]]
+      * [[Loader|Api-Loader]]
+      * [[Scene|Api-Scene]]
       * [[Managing Your Assets]]
     * Tools
       * [[Kravur]]
-    * [[Third Party Services]]
+    * Miscellaneous
+      * [[Java Projects|Java]]
+      * [[Flash Projects|Flash]]
