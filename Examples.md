@@ -30,3 +30,10 @@ Currently supported parameters are:
 * psm
 * dalvik
 * tizen
+
+
+If you are not building for html5 or flash, a separate system-build directory will be created inside the build subdirectory, containing the translated sources and a project for the native IDE of the target (Visual Studio, XCode, Code::Blocks or Eclipse respectively).
+
+khamake tries to encode all assets for you automatically but due to the mp3 and aac patent restrictions those encoders are not included. To let khamake use external encoders for that job, call it like this:
+
+    node Kha/make flash --aac "/path/to/faac -o {out} {in}" --mp3 "/path/to/lame -S -h {in} {out}"
