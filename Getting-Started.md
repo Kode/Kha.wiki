@@ -1,25 +1,46 @@
-To use Kha you need [git](http://git-scm.com) and [node](http://nodejs.org) (v0.12.0+) .
+##Getting Started
+To use Kha you need [git](http://git-scm.com) and [node](http://nodejs.org) (v0.12.0+).
 
-Our github page contains several example projects to get you started.
+***Installing NodeJS***
 
-The git urls are as follows:
-* [Blocks From Heaven](https://github.com/KTXSoftware/BlocksFromHeaven.git)
-* [Shader](https://github.com/KTXSoftware/Shader.git)
-* [Ploing](https://github.com/KTXSoftware/Ploing.git)
-* [TPlayer](https://github.com/KTXSoftware/TPlayer.git)
-* [Velvet Worm](https://github.com/KTXSoftware/VelvetWorm.git)
+You can get a copy of NodeJS on its site <a target="_blank" href="http://nodejs.org/">here</a> and install it.
 
-_git clone --recursive_ one of the projects - or if you want a fresh start, type:
-_git clone --recursive https://github.com/KTXSoftware/Empty.git_
 
-A complete clone can take a while, because it contains the complete source history of all used libraries. You can omit the history by adding the --depth=1 parameter.
+***Update NodeJS***
 
-Navigate to the directory and execute _node Kha/make flash_. This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call khamake again with a different parameter to build your project for a different system. Currently supported parameters are:
+If you have NodeJS already installed make sure it's updated!
+You can do so with the following commands.
+<pre lang="bash">
+sudo npm cache clean -f
+node --version
+sudo npm install -g n
+sudo n stable
+node --version
+</pre>
 
-windows linux android windowsrt osx ios html5 flash wpf xna java psm dalvik
 
-If you are not building for html5 or flash, a separate system-build directory will be created inside the build subdirectory, containing the translated sources and a project for the native IDE of the target (Visual Studio, XCode, Code::Blocks or Eclipse respectively).
+***Starting with Kha***
 
-khamake tries to encode all assets for you automatically but due to the mp3 and aac patent restrictions those encoders are not included. To let khamake use external encoders for that job, call it like this:
+Kha projects are usually handled using git submodules so that every dependency is properly versioned.
+Even the Haxe compiler itself is just a submodule.
 
-    node Kha/make flash --aac "/path/to/faac -o {out} {in}" --mp3 "/path/to/lame -S -h {in} {out}"
+If you want to add Kha as a submodule for your git project just use
+<pre lang="bash">
+git submodule add https://github.com/KTXSoftware/Kha
+git submodule update --init --recursive
+</pre>
+
+You can also clone the [Empty project](https://github.com/KTXSoftware/Empty) and start from it!
+<pre lang="bash">
+git clone --recursive https://github.com/KTXSoftware/Empty.git
+</pre>
+
+
+***Updating Kha***
+
+If you want to update the Kha submodules in your repository you can do it with just this command!
+
+<pre lang="bash">
+git submodule foreach git pull origin master
+</pre>
+
