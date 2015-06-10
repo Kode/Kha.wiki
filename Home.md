@@ -14,10 +14,9 @@ TODO LOGO
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Audio]]
-      * [[Sound Effects]]
     * [[Graphics]]
     * [[Managing Your Assets]]
-    * Tools
+    * [[Tools]]
       * [[Kravur]]
     * [[Third Party Services]]
       * [[AdMob in Kha]]
