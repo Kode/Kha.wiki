@@ -26,4 +26,5 @@ With Kha you can build applications and games that run with native performance i
       * [[Managing Your Assets]]
     * Tools
       * [[Kravur]]
-    * [[Third Party Services]]
+    * Miscellaneous
+      * [[Java Projects|Java]]
