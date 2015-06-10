@@ -9,7 +9,6 @@ TODO LOGO
       * [[Engines using Kha]]
     * [[Setting-Up Your Development Environment (SublimeText 3)]]
     * [[Getting Started]]
-      * [[Updating Your Kha Version|Updating Kha]]
       * [[Examples]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
