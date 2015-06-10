@@ -1,5 +1,6 @@
 ## Games made with Kha
-Kha is still the new in the school but it got already a few toy!
+Kha is still the new in the school but it got already a few toys!
+Here is a list with all the games made with Kha! (If you want your game here just edit the page ;))
 
 [![Game](http://i.imgur.com/I2L3y2e.png)][game1]
 
