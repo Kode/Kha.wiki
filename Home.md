@@ -14,22 +14,9 @@ TODO LOGO
     * [[Audio]]
       * [[Sound Effects]]
     * [[Graphics]]
-      * [[Fullscreen & VSync]]
-      * [[Clearing the Screen]]
-      * 3D Graphics
-            * [[Quick Start]]
-            * [[Models]]
-            * [[Material and Environment]]
-            * [[ModelBatch]]
-            * [[ModelBuilder, MeshBuilder and MeshPartBuilder]]
-            * [[3D Animations and Skinning]]
-            * [[Importing Blender Models in libGDX]]
-            * [[3D Particle Effects]]
-            * Perspective Camera ??
-            * Picking ??
     * [[Managing Your Assets]]
     * Tools
-      * [[Texture Packer]]
+      * [[Kravur]]
     * [[Third Party Services]]
       * [[AdMob in Kha]]
       * [[Google Play Game Services in Kha]]
