@@ -17,6 +17,7 @@ With Kha you can build applications and games that run with native performance i
     * [[Getting Started]]
       * [[Examples]]
       * [[project.kha]]
+      * [[Thrid Party Libraries|Libraries]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[APIs]]
@@ -28,3 +29,4 @@ With Kha you can build applications and games that run with native performance i
       * [[Kravur]]
     * Miscellaneous
       * [[Java Projects|Java]]
+      * [[Flash Projects|Flash]]
