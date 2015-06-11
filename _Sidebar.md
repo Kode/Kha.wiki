@@ -13,6 +13,7 @@
       * [[Thrid Party Libraries|Libraries]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
+    * [[Documentation|http://api.kha.ktxsoftware.com/]]
     * [[APIs]]
       * [[Game|Api-Game]]
       * [[Loader|Api-Loader]]
