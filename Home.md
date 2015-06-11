@@ -20,6 +20,7 @@ With Kha you can build applications and games that run with native performance i
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[APIs]]
+      * [[Documentation|http://api.kha.ktxsoftware.com/]]
       * [[Game|Api-Game]]
       * [[Loader|Api-Loader]]
       * [[Scene|Api-Scene]]
