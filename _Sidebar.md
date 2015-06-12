@@ -6,7 +6,7 @@
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
       * [[Differences to OpenFL|OpenFL]]
-    * [[Setting-Up Your Development Environment (SublimeText 3)]]
+    * [[Setting Up Your Development Environment (SublimeText 3 | Flash Develop)]]
     * [[Getting Started]]
       * [[Examples]]
       * [[project.kha]]
