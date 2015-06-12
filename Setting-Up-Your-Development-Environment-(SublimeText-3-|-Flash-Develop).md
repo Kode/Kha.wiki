@@ -1,5 +1,5 @@
-# Setting Up Your Development Environment
+## Setting Up Your Development Environment
 
-## Setting up SublimeText 3
+### Setting up SublimeText 3
 
-## Setting up Flash Develop
+### Setting up Flash Develop
