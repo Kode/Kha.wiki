@@ -12,6 +12,7 @@ With Kha you can build applications and games that run with native performance i
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
       * [[Differences to OpenFL|OpenFL]]
+      * [[Kha vs the world]]
     * [[Setting-Up Your Development Environment]]
     * [[Getting Started]]
       * [[Examples]]
