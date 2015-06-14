@@ -7,4 +7,4 @@ In a test machine Windows 8.1, i5 4690, gtx970 we achieved **131.000** moving bu
 You can check a more detailed and updated results here: http://goo.gl/IazeRQ
 Also you can see how we perform against others ;)
 
-Thanks to (dmitryhryppa)[https://twitter.com/dmitryhryppa] for running all tests!
+Thanks to [dmitryhryppa](https://twitter.com/dmitryhryppa) for running all tests!
