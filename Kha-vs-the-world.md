@@ -4,6 +4,9 @@ So, the test is just a moving sprites, without alpha, scale and rotation.
 
 In a test machine Windows 8.1, i5 4690, gtx970 we achieved **131.000** moving bunnies at 60 fps!
 
-You can check a more detailed and updated results, and how we perform against other engines, here: http://goo.gl/IazeRQ
+
+![Performance chart](http://i.imgur.com/E2FlZgG.png)
+
+You can check a more updated results here: http://goo.gl/IazeRQ
 
 Thanks to [dmitryhryppa](https://twitter.com/dmitryhryppa) for running all tests!
