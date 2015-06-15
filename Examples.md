@@ -1,6 +1,7 @@
 Kha has several samples available for you to try!
 
 The git urls are as follows:
+* [3D example](https://github.com/KTXSoftware/MeshLoader.git)
 * [Blocks From Heaven](https://github.com/KTXSoftware/BlocksFromHeaven.git)
 * [Shader](https://github.com/KTXSoftware/Shader.git)
 * [Ploing](https://github.com/KTXSoftware/Ploing.git)
