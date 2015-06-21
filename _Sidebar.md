@@ -21,7 +21,7 @@
       * [[Scene|Api-Scene]]
       * [[Managing Your Assets]]
     * Tools
-      * [[Kravur]]
+      * [[Kravur (Adding fonts)]]
     * Miscellaneous
       * [[Java Projects|Java]]
       * [[Flash Projects|Flash]]
