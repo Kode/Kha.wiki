@@ -14,4 +14,5 @@ And that will create a file you will need to place it in the Assets folder and t
 	}
 
 For using into the game you just need to do something like this:
+
 	font = Loader.the.loadFont("myfont", new FontStyle(false, false, false), 12);
