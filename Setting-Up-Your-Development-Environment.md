@@ -1,5 +1,9 @@
 ## Setting Up Your Development Environment
 
+### Setting up FlashDevelop
+[FlashDevelop](http://www.flashdevelop.org/) comes with Haxe support out of the box.
+Also khamake creates FlashDevelop projects automatically in the build subdirectory of your project.
+
 ### Setting up SublimeText 3
 First install Sublime Text 3 you can find it here: http://www.sublimetext.com/3
 
@@ -10,5 +14,3 @@ Once you have it open the Package controller and install the following packages:
 * Color Highlither
 * Neon Color Scheme
 * Haxe
-
-### Setting up Flash Develop
