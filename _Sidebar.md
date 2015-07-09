@@ -11,7 +11,7 @@
     * [[Getting Started]]
       * [[Examples]]
       * [[project.kha]]
-      * [[Thrid Party Libraries|Libraries]]
+      * [[Third Party Libraries|Libraries]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
