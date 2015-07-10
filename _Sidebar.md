@@ -18,7 +18,7 @@
     * [[APIs]]
       * [[Game|Api-Game]]
       * [[Loader|Api-Loader]]
-      * [[Scene|Api-Scene]]
+      * [[Graphics2|Api Painter]]
       * [[Managing Your Assets]]
     * Tools
       * [[Kravur (Adding fonts)]]
