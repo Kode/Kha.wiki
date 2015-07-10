@@ -24,7 +24,7 @@ With Kha you can build applications and games that run with native performance i
     * [[APIs]]
       * [[Game|Api-Game]]
       * [[Loader|Api-Loader]]
-      * [[Scene|Api-Scene]]
+      * [[Graphics2|Api Painter]]
       * [[Managing Your Assets]]
     * Tools
       * [[Kravur (Adding fonts)]]
