@@ -11,10 +11,11 @@ The git urls are as follows:
 _git clone --recursive_ one of the projects -
 or if you want a fresh start, type:
 _git clone --recursive https://github.com/KTXSoftware/Empty.git_
+If you use kha from haxelib it is sufficient to do a plain clone (without the --recursive option).
 
 A complete clone can take a while, because it contains the complete source history of all used libraries. You can omit the history by adding the --depth=1 parameter.
 
-Navigate to the directory and execute _node Kha/make flash_. This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call khamake again with a different parameter to build your project for a different system.
+Navigate to the directory and execute `node Kha/make flash` or `haxelib run kha flash`. This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call khamake again with a different parameter to build your project for a different system.
 
 Currently supported parameters are:
 * windows
