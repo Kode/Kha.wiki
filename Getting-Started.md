@@ -1,5 +1,14 @@
 ##Getting Started
-To use Kha you need [git](http://git-scm.com) and [node](http://nodejs.org) (v0.12.0+).
+Kha supports a haxelib based workflow and a git based workflow. Using haxelib is easier and recommended when getting started with Kha. Using git is more robust and recommended when starting an actual project with Kha.
+
+#haxelib
+haxelib comes with every regular install of Haxe. Install Kha using `haxelib install kha`.
+
+To create a new Kha project run `haxelib run kha --init` inside of an empty directory. Now you can create some project files using for example `haxelib run kha` (will create a project for the system you're currently running) or `haxelib run kha html5` (html5 project compile and run very fast) or `haxelib run kha flash` (flash currently has the best debugging support). Project files are by default created inside of a build subdirectory.
+
+
+#git
+To use Kha's git based workflow you need [git](http://git-scm.com) and [node](http://nodejs.org) (v0.12.0+).
 
 ***Installing NodeJS***
 
