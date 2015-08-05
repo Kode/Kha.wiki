@@ -4,7 +4,7 @@ So, the test is just a moving sprites, without alpha, scale and rotation.
 
 In a test machine Windows 8.1, i5 4690, gtx970 we achieved **181.000** moving bunnies at 60 fps!
 
-![Performance chart](http://i.imgur.com/DNWRY0g.png)
+![Performance chart](http://i.imgur.com/5ixIbpp.png)
 
 You can check a more updated results here: http://themozokteam.com/playground/frameworkstest/
 
