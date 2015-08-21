@@ -7,7 +7,8 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 	{
 		"name": "SML",
 		"width": 600,
-		"height": 520
+		"height": 520,
+		"antiAliasingSamples": 2
 	},
 	"assets":
 	[
@@ -30,6 +31,12 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 			"type": "blob",
 			"file": "level.map",
 			"name": "level.map"
+		},
+		{
+			"type": "font",
+			"file": "arial.ttf",
+			"size": 14,
+			"name": "Arial"
 		}
 	],
 	"rooms":
@@ -43,7 +50,8 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 				"blockcoin",
 				"coin",
 				"music1",
-				"level.map"
+				"level.map",
+				"Arial14.kravur"
 			]
 		}
 	]
