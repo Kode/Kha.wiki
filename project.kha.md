@@ -2,7 +2,7 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 
 ```json
 {
-	"format": 2,
+	"format": 3,
 	"game":
 	{
 		"name": "SML",
@@ -19,12 +19,12 @@ Kha uses a JSON file called project.kha to organize the assets of your project a
 		},
 		{
 			"type": "sound",
-			"file": "coin",
+			"file": "coin.wav",
 			"name": "coin"
 		},
 		{
 			"type": "music",
-			"file": "music1",
+			"file": "music1.wav",
 			"name": "music1"
 		},
 		{
