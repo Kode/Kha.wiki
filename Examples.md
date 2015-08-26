@@ -22,6 +22,7 @@ Currently supported parameters are:
 * windows
 * linux
 * android
+* android-native
 * windowsrt
 * osx
 * ios
