@@ -23,7 +23,7 @@ Currently supported parameters are:
 * linux
 * android
 * android-native
-* windowsrt
+* windowsapp
 * osx
 * ios
 * html5
@@ -32,9 +32,8 @@ Currently supported parameters are:
 * xna
 * java
 * psm
-* dalvik
 * tizen
-
+* unity
 
 If you are not building for html5 or flash, a separate system-build directory will be created inside the build subdirectory, containing the translated sources and a project for the native IDE of the target (Visual Studio, XCode, Code::Blocks or Eclipse respectively).
 
