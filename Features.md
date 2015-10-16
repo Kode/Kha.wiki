@@ -6,7 +6,7 @@
 * Generational audio API design
 * Support super fast 2D graphics
 * Support high end 3D graphics
-* Can sun on top of other game engines
+* Can run on top of other game engines
 * Support GLSL shaders
 
 
