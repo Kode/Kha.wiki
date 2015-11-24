@@ -18,6 +18,7 @@ With Kha you can build applications and games that run with native performance i
       * [[Examples]]
       * [[project.kha]]
       * [[Thrid Party Libraries|Libraries]]
+      * [[System Defines]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
