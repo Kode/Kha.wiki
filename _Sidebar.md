@@ -12,6 +12,7 @@
       * [[Examples]]
       * [[project.kha]]
       * [[Third Party Libraries|Libraries]]
+      * [[System Defines]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
