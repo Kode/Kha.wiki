@@ -10,6 +10,7 @@
     * [[Setting Up Your Development Environment]]
     * [[Getting Started]]
       * [[Examples]]
+      * [[Tutorials]]
       * [[project.kha]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
