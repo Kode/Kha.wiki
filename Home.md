@@ -17,7 +17,7 @@ With Kha you can build applications and games that run with native performance i
     * [[Getting Started]]
       * [[Examples]]
       * [[Tutorials]]
-      * [[project.kha]]
+      * [[khafile.js]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
     * [[A Simple Kha Game]]
