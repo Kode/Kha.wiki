@@ -50,10 +50,10 @@ git clone --recursive https://github.com/KTXSoftware/Empty.git
 
 If you want to use only one clone of the Kha repository for all of your projects, you can clone Kha in a place in your system, and use this path when use Kha, like `node <kha-path>/make`. To get things easier, create a batch file or script with the complete command.  
 In Windows, this can be a .bat file on the windows folder with this:
-<pre lang="bash">
+```
 @echo off
 node <kha-path>\make %*
-</pre>
+```
 
 
 ***Updating Kha***
