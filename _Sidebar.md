@@ -11,7 +11,7 @@
     * [[Getting Started]]
       * [[Examples]]
       * [[Tutorials]]
-      * [[project.kha]]
+      * [[khafile.js]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
     * [[A Simple Kha Game]]
