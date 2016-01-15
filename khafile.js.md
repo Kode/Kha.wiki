@@ -1,0 +1,52 @@
+Kha uses a javascript file called khafile.js where you configure your project. A basic khafile.js looks like this:
+```
+var project = new Project('ProjectName');
+
+project.addAssets('Assets/**');
+project.addSources('Sources');
+
+return project;
+```
+This just set the Assets and Source folders, and use the default configuration for other options.
+
+##Available options for the project:
+
+Set the Assets folder:
+```
+project.addAssets('Assets/**');
+```
+
+
+Set the Source folder:
+```
+project.addSources('Sources');
+```
+You can use multiple source folders, including external folders.
+
+
+Add a library to the project:
+```
+project.addLibrary('Kha2D');
+```
+The library needs to be in a folder called 'Libraries' in the root of your project, or can be a haxelib library.
+
+
+Set a Shader folder:
+```
+project.addShaders('Sources/Shaders/**');
+```
+
+
+Set the initial window size in flash and html5:
+```
+project.windowOptions.width = 1366;
+project.windowOptions.height = 768;
+```  
+
+
+Set specific options for the flash target:
+```
+project.targetOptions.flash.swfVersion = 11.6;
+project.targetOptions.flash.framerate = 42;
+project.targetOptions.flash.stageBackground = 'ff0000';
+```
