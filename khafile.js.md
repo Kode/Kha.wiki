@@ -7,7 +7,7 @@ project.addSources('Sources');
 
 return project;
 ```
-This just set the Assets and Source folders, and use the default configuration for other options.
+This set the Assets and Source folders, and use the default configuration for other options.
 
 ##Available options for the project:
 
