@@ -54,6 +54,12 @@ In Windows, this can be a .bat file on the windows folder with this:
 @echo off
 node <kha-path>\make %*
 ```
+Or on linux, a shell script:
+```
+#!/bin/bash
+node /<kha-path>/make $1
+```
+
 
 
 ***Updating Kha***
