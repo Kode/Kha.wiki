@@ -14,3 +14,5 @@ Once you have it open the Package controller and install the following packages:
 * Color Highlither
 * Neon Color Scheme
 * Haxe
+
+To make autocomplete to work, create a project with khamake, open the project directory in sublime text, expand the build folder, then right click in the hxml file of your target and choose "Add haxe build file to project".
