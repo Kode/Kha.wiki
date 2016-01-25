@@ -9,10 +9,8 @@ Kha provides full 3D support on most targets using a new and easy API and GLSL (
 
 OpenFL is better supported inside the Haxe community with lots of libraries that build on it. Kha is relatively new.
 
-Kha can easily work completely independent of haxelib. Just clone --recursive a Kha project and you have everything you need and everything is versioned. This improves robustness considerably. A haxelib version however will be provided, too.
+Kha can easily work completely independent of haxelib. Just clone --recursive a Kha project and you have everything you need and everything is versioned. This improves robustness considerably. A haxelib version however is provided, too.
 
 Kha does not try to directly compile projects completely. Instead it creates project files for the most popular IDEs, allowing you to debug, profile, tweak, develop or just compile the project. This is a little less convenient but much more flexible.
 
 Kha favors static compilation. By default no dynamically linked libraries are needed or created.
-
-Kha includes a complete 2D game engine.
