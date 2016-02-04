@@ -1,3 +1,5 @@
+This page is outdated. Kha now uses a javascript make file: [khafile.js]
+
 Kha uses a JSON file called project.kha to organize the assets of your project and some essential project data. A basic project.kha looks like this:
 
 ```json
