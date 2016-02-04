@@ -1,3 +1,5 @@
+This page is outdated. The scene api was separated from Kha and now you can find it in the [Kha2D](https://github.com/KTXSoftware/Kha2D) library.
+
 # Scene
 The Scene keeps track of all game objects at runtime. It handles an unrestricted amount of parallax scrolling tilemaps and sprites. The tilemaps are split up in two lists - backgrounds are drawn behind the sprites, foregrounds are drawn on top of the sprites. If a more complicated layout is needed, that includes multiple sprite layers, multiple Scenes can be created. Sprites are handled in three different lists (heroes, enemies and projectiles) to optimize the collision routines. Those lists can be used at will (heroes does not have to include real heroes), the specific names were only chosen, because they are fitting for most games. Only sprites in different lists can collide with each other.
 
