@@ -1,2 +1,0 @@
-# Game
-The Game class is the central point of a running Kha application. If provides callbacks for user input and the main application lifetime callbacks (the update and render methods). By default the update and render methods power the Scene class, but this behavior can be overridden.
