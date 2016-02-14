@@ -50,3 +50,10 @@ project.targetOptions.flash.swfVersion = 11.6;
 project.targetOptions.flash.framerate = 42;
 project.targetOptions.flash.stageBackground = 'ff0000';
 ```
+
+
+Set specific options for the android-native target:
+```
+project.targetOptions.android_native.package = 'com.example.app';
+project.targetOptions.android_native.screenOrientation = 'portrait';
+```
