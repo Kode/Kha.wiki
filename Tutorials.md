@@ -3,3 +3,4 @@
 * [Tutorial for Kha Framework by James Hofmann](http://htmlpreview.github.io/?https://raw.githubusercontent.com/triplefox/khaguide/master/build/book.html)
   * [Live demo](http://ludamix.com/games/khaguide/)
   * [GitHub](https://github.com/triplefox/khaguide)
+* [kha examples by Lewis Lepton](https://github.com/lewislepton/kha-examples)
