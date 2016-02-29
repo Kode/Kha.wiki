@@ -21,7 +21,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[HTML5 Worker]]
       * [[Windows]]
       * [[Windows Universal]]
-      * [[OSX]]
+      * [[OS X]]
       * [[Linux]]
       * [[Android]]
       * [[Android (native)]]
