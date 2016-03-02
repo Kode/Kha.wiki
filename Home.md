@@ -52,7 +52,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[kha.audio1]]
       * [[kha.audio2]]
       * [[kha.graphics1]]
-      * [[kha.graphics2|Api Painter]]
+      * [[kha.graphics2]]
       * [[kha.graphics3]]
       * [[kha.graphics4]]
       * [[kha.input]]
