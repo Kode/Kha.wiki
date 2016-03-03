@@ -24,6 +24,7 @@ Some of these are ported from existing Haxe solutions(see repositories), some ar
 - [Chartboost Ads](https://github.com/luboslenco/chartboost_kha)
 - [Flurry Analytics](https://github.com/luboslenco/flurry_kha)
 - [SysTools](https://github.com/luboslenco/systools_kha)
+- [wyn-kha-lib (many libraries like Admob, Facebook, and GA)](https://github.com/laxa88/wyn-kha-lib)
 
 ### Others libraries and projects
 We have a [thread](http://forum.kode.tech/topic/5/kha-libraries) on the forum with a list of libraries of general use.
