@@ -4,3 +4,8 @@
   * [Live demo](http://ludamix.com/games/khaguide/)
   * [GitHub](https://github.com/triplefox/khaguide)
 * [Kha examples by Lewis Lepton](https://github.com/lewislepton/kha-examples)
+
+### Video tutorials
+
+* [Live Game by Skyler Parr](https://www.youtube.com/playlist?list=PL6F_5y-xGOqP8ZhKe3zvJEZbs7ar1TKJ6)
+* [Implementing a Raspberry Pi Target - Part 1 by Robert Konrad](https://www.youtube.com/watch?v=U6pKy0IWN6c)
