@@ -26,6 +26,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[Android]]
       * [[Android (native)]]
       * [[iOS]]
+      * [[Raspberry Pi]]
       * [[Tizen]]
       * [[Flash]]
       * [[node.js]]
