@@ -70,3 +70,9 @@ If you want to update the Kha submodules in your repository you can do it with j
 git submodule foreach --recursive git pull origin master
 </pre>
 
+If you are using Kha from a separate place, use the above command in your Kha directory, and after this use this command to update Kha itself:
+
+<pre>
+git pull origin master
+</pre>
+otherwise only the submodules of Kha would be updated. 
