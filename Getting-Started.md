@@ -24,7 +24,7 @@ You can do so with the following commands.
 sudo npm cache clean -f
 node --version
 sudo npm install -g n
-sudo n stable
+sudo npm stable
 node --version
 </pre>
 
