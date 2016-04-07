@@ -37,6 +37,12 @@ project.addShaders('Sources/Shaders/**');
 ```
 
 
+Set a Compiler Flag:
+```
+project.addDefine('debug_collisions');
+```
+
+
 Set the initial window size in flash and html5:
 ```
 project.windowOptions.width = 1366;
