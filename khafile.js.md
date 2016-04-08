@@ -63,3 +63,10 @@ Set specific options for the android-native target:
 project.targetOptions.android_native.package = 'com.example.app';
 project.targetOptions.android_native.screenOrientation = 'portrait';
 ```
+
+
+Set specific options for the android (Java) target:
+```
+project.targetOptions.android.package = 'com.example.app';
+project.targetOptions.android.screenOrientation = 'portrait';
+```
