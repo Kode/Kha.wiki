@@ -1,4 +1,3 @@
-## Games made with Kha
 Feel welcome to showcase your Kha powered games!
 
 [![Game](http://luboslenco.com/spiralride/images/header.png)](http://luboslenco.com/spiralride/)
