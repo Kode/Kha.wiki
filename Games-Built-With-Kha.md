@@ -1,8 +1,6 @@
 ## Games made with Kha
-Kha is still the new in the school but it got already a few toys!
-Here is a list with all the games made with Kha! (If you want your game here just shot us a message.)
+Feel welcome to add your Kha powered games!
 
-[![Game](http://i.imgur.com/I2L3y2e.png)][game1]
+[![Game](http://luboslenco.com/spiralride/images/header.png)](http://luboslenco.com/spiralride/)
 
-
-[game1]: http://luboslenco.com/spiralride/
+[![Game](http://luboslenco.com/castlesiege/images/header.png)](http://luboslenco.com/castlesiege/)
