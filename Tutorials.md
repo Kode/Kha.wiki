@@ -4,6 +4,7 @@
   * [Live demo](http://ludamix.com/games/khaguide/)
   * [GitHub](https://github.com/triplefox/khaguide)
 * [Kha examples by Lewis Lepton](https://github.com/lewislepton/kha-examples)
+* [kha-tuts by hazagames](https://github.com/hazagames/kha-tuts)
 
 ### Video tutorials
 
