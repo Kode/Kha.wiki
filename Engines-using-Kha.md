@@ -6,3 +6,4 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Cycles](https://github.com/luboslenco/cyclesgame): 3D game engine that integrates into Blender.
 - [Komponent2D](https://github.com/Marc010/Komponent2D): A component based game engine with Kha.
 - [Kha2D](https://github.com/KTXSoftware/Kha2D): A simple 2D engine built using Kha.
+- [Kala](https://github.com/hazagames/Kala): A 2D game engine powered by Kha.
