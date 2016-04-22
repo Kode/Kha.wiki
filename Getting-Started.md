@@ -57,9 +57,8 @@ node <kha-path>\make %*
 Or on linux, a shell script:
 ```
 #!/bin/bash
-node /<kha-path>/make $1
+node /<kha-path>/make $@
 ```
-
 
 
 ***Updating Kha***
