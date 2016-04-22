@@ -15,6 +15,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[khafile.js]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
+      * [[Profiling]]
     * **System targets**
       * [[HTML5]]
       * [[HTML5 (native)]]
