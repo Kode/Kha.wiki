@@ -14,6 +14,7 @@
       * [[khafile.js]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
+      * [[Profiling]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
