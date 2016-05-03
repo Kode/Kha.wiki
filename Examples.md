@@ -18,7 +18,9 @@ A complete clone can take a while, because it contains the complete source histo
 
 Navigate to the directory and execute `node Kha/make flash` or `haxelib run kha flash`. This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call khamake again with a different parameter to build your project for a different system.
 
-Currently supported parameters are:
+To build from the command line, you can run `haxelib run kha --compile` (compiles only) or `haxelib run kha --run` to build and run.
+
+Currently supported parameters for khamake are:
 * windows
 * linux
 * android
