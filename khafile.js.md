@@ -73,6 +73,6 @@ project.targetOptions.android.screenOrientation = 'portrait';
 
 Set specific options for the iOS target:
 ```
-project.targetOptions.android.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
-project.targetOptions.android.organizationName = 'Your Awesome Organization';
+project.targetOptions.ios.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
+project.targetOptions.ios.organizationName = 'Your Awesome Organization';
 ```
