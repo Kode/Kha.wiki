@@ -1,5 +1,29 @@
 ##Getting Started
-Kha supports a haxelib based workflow and a git based workflow. Using haxelib is easier and recommended when getting started with Kha. Using git is more robust and recommended when starting an actual project with Kha.
+
+Kha supports multiple workflows:
+
+* [Kode Studio](#kode-studio)
+* [Haxelib](#haxelib)
+* [Git](#git)
+
+Using Kode Studio is the easiest way of getting started with Kha, followed by the haxelib workflow. Using git is more robust and recommended when starting an actual project with Kha.
+
+#Kode Studio
+
+[Kode Studio](https://github.com/KTXSoftware/KodeStudio) is a fork of [Visual Studio Code](https://code.visualstudio.com/). It is a portable cross-platform IDE optimized for Kha development that comes bundled with a version of Kha and useful extensions. It features debugging support based on VSCode's Chrome debugger, Haxe's JavaScript target, and a modified Kha HTML5 target.
+
+To get started with Kha and Kode Studio, download the build supported by your operating system:
+
+* [Linux (32-bit)](https://github.com/KTXSoftware/KodeStudio-linux32)
+* [Linux (64-bit)](https://github.com/KTXSoftware/KodeStudio-linux64)
+* [OSX](https://github.com/KTXSoftware/KodeStudio.app)
+* [Windows (32-bit)](https://github.com/KTXSoftware/KodeStudio-win32)
+
+From within Kode Studio, open an empty directory on your file system. Press `F1` to open the VSCode command palette, then search for and execute `Init Kha Project`. A project template should now be set up in your project directory.
+
+To build the project, open up the command palette and execute `Compile Kha Project`. If everything was set up correctly in the previous steps an empty black window should open up. Congratulations, you have just built your first Kha project! The result should be located in the `build` directory at the root of your project folder. Note that Kode Studio builds HTML5 projects by default because its debugger is based on the HTML5 Kha target.
+
+The version of Kha used by Kode Studio is located in `[Kode Studio]/resources/app/extensions/kha/Kha`. However, Kode Studio can be configured to use a different one. This is done by opening up Kode Studio user settings (`File > Preferences > User Settings`) and setting the `kha.khaPath` property to the path of your desired Kha library version.
 
 #haxelib
 haxelib comes with every regular install of Haxe. Install Kha using `haxelib install kha`.
