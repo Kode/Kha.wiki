@@ -19,7 +19,7 @@
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
     * [[APIs]]
-      * [[Graphics2|Api Painter]]
+      * [[Graphics2|kha.graphics2]]
       * [[Managing Your Assets]]
     * Miscellaneous
       * [[Java Projects|Java]]
