@@ -18,8 +18,7 @@
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
     * [[Documentation|http://api.kha.ktxsoftware.com/]]
-    * [[APIs]]      
-      * [[Loader|Api-Loader]]
+    * [[APIs]]
       * [[Graphics2|Api Painter]]
       * [[Managing Your Assets]]
     * Miscellaneous
