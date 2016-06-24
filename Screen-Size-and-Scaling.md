@@ -1,4 +1,3 @@
-Initial screen size is the value in project.kha. Actual screen size is in kha.Sys.pixelWidth and kha.Sys.pixelHeight.
+An initial screen size can be provided for some targets (currently desktop targets) via the System.init call by providing width and height parameters in the options object. The actual, current screen size is in kha.System.windowWidth() and kha.System.windowHeight().
 
-On mobile, the values from project.kha are ignored and Kha renders at device native resolution. If you wish you can use the Scaler class to scale screen automatically.
-
+On many targets (mobile, html5,...) the width/height values in the init call are ignored and Kha renders at device native resolution. If you wish you can use the Scaler class to scale a render target (an Image created using Image.createRenderTarget) automatically.
