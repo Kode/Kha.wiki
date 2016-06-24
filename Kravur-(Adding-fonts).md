@@ -1,4 +1,5 @@
-#Kravur (Adding fonts)
+#Kravur (Adding fonts) - *outdated information*
+
 ## Generate the font file
 Kravur is used to add fonts to your application. You can find it in Kha/Tools/Kravur.
 In order to use it you need to use the terminal or CMD.
