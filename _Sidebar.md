@@ -22,8 +22,6 @@
       * [[Loader|Api-Loader]]
       * [[Graphics2|Api Painter]]
       * [[Managing Your Assets]]
-    * Tools
-      * [[Kravur (Adding fonts)]]
     * Miscellaneous
       * [[Java Projects|Java]]
       * [[Flash Projects|Flash]]
