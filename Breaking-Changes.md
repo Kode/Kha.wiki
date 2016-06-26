@@ -1,0 +1,1 @@
+* 2016-06-26: The android-native exporter has been updated and now exports projects for Android Studio 2 (specifically tested with Android Studio 2.1.2). This breaks compatibility with earlier releases of Android Studio. Implemented in [98b61](https://github.com/KTXSoftware/Kha/commit/98b615b8ffbe3bc711ed808bda8c11f542c85634).
