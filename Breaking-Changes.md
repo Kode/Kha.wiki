@@ -1,3 +1,4 @@
+* 2016-07-31: Cheer, Kode Studio 16.7.2 is here, fixes compatibility with latest khamake update.
 * 2016-07-31: Beware, tonight's khamake changes break Kode Studio support. Kode Studio update incoming later today...
 * 2016-07-31: khafiles are now asynchronous. They don't **return project** anymore, instead they **resolve(project)**. Implemented in [ae80da9](https://github.com/KTXSoftware/Kha/commit/ae80da9cff5fb0e106d1ca2ca53534cf5058a45c)
 * 2016-07-10: (Fast)Matrix4.perspectiveProjection used to take degrees for the fovY parameter. No more! Implemented in [a8584b4](https://github.com/KTXSoftware/Kha/commit/a8584b472734d742098c4174143802057ce28f1d).
