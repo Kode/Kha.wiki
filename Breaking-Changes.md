@@ -1,3 +1,4 @@
+* 2016-08-01: Please note that you need to update node.js if you encounter _[SyntaxError: Unexpected token =]_.
 * 2016-07-31: Cheer, Kode Studio 16.7.2 is here, fixes compatibility with latest khamake update.
 * 2016-07-31: Beware, tonight's khamake changes break Kode Studio support. Kode Studio update incoming later today...
 * 2016-07-31: khafiles are now asynchronous. They don't **return project** anymore, instead they **resolve(project)**. Implemented in [ae80da9](https://github.com/KTXSoftware/Kha/commit/ae80da9cff5fb0e106d1ca2ca53534cf5058a45c)
