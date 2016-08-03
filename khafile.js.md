@@ -5,7 +5,7 @@ var project = new Project('ProjectName');
 project.addAssets('Assets/**');
 project.addSources('Sources');
 
-return project;
+resolve(project);
 ```
 This set the Assets and Source folders, and use the default configuration for other options.
 
