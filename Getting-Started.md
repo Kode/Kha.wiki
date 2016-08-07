@@ -33,7 +33,7 @@ To create a new Kha project run `haxelib run kha --init` inside of an empty dire
 When using Windows you will eventually have to install Microsoft's dxwebsetup.exe. This is included in Kha's Kore/Tools/krafix subdirectory.
 
 #git
-To use Kha's git based workflow you need [git](http://git-scm.com) and [node](http://nodejs.org) (v4.0+). Calls to the build system looks slightly different, instead of `haxelib run kha` you will have to call `node Kha/make`. The `haxelib run kha --init` node equivalent is `node Kha/make --init`.
+To use Kha's git based workflow you need [git](http://git-scm.com) and [node](http://nodejs.org) (v6.0+). Calls to the build system looks slightly different, instead of `haxelib run kha` you will have to call `node Kha/make`. The `haxelib run kha --init` node equivalent is `node Kha/make --init`.
 
 ***Installing NodeJS***
 
