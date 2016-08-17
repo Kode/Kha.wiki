@@ -7,9 +7,9 @@ The same analogy works for image files.
 
 ## Expected formats
 khamake expects the assets to be in this formats:
-* Images: png
+* Images: png, jpg, hdr
 * Sounds: wav
-* Videos: ?
+* Videos: mp4
 
 Any other format will not be change and will be available in your code through Assets.blobs as Bytes.
 
