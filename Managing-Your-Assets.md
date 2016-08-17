@@ -1,5 +1,5 @@
 # Include your assets
-To use assets in kha first you need to include them into your proyect(khafile.js) so khamake can find them during the build stage. By default the folder Assets is created and linked in khafile.js, but you can add other folders by adding project.addAssets('OtherAssetFolder/**'); in your khafiles.js.
+To use assets in kha first you need to include them into your project (khafile.js) so khamake can find them during the build stage. By default the folder Assets is created and linked in khafile.js, but you can add other folders by adding project.addAssets('OtherAssetFolder/**'); in your khafiles.js.
 
 # khamake
 one of the responsibilities of khamake beside building your proyect, is to transform your assets into more optimize format depending on your target. So for example you add a .wav in your assets folder and you want to build to windows or mac it will generate a .ogg file. If you target html5 and add the --mpeg command (node Kha/make html5--ffmpeg "/path/to/ffmpeg.exe [need the .exe](https://ffmpeg.org/download.html)) it will generate a .mp4 or in flash a .mp3. 
