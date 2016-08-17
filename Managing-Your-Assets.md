@@ -17,7 +17,7 @@ Any other format will not be change and will be available in your code through A
 Befoure you can use an asset you need to load it into memory, to do so you need to use one of the loading method under the class Assets. If you want to load everything you can call loadEverything, but its only recomended if you dont use many assets, otherwise you will fill your memory. 
 
 # Using the assets in your code
-To use your assets after is loaded into memory, you just need to call Assets.<type of asset>.nameOfAsset.
+To use your assets after they are loaded into memory, you just need to call Assets.<type of asset>.nameOfAsset.
 ## Add more assets
 Every time you add more assets you need to call make command.
 ##Assets names
