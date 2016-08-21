@@ -1,22 +1,6 @@
 Your app is running slow or allocates ton's on memory, well it's time to profile it!
 
-## Flash target
-### Adobe Scout
-  * Get it here: https://www.adobe.com/products/scout.html, it's free but requires registration on the Adobe site
-
-#### Setup
-Make sure port 7934 is open and unused. For basic instrumentation (Framerate, cpu usage, ...) no further setup is required. For more advanced instrumentation (Memory (de)allocation, Stage3d captures) edit your khafile.js.
-
-```js
-project.addDefine('advanced-telemetry');
-```
-
-#### Profiling and further reading
-Just start Scout, then start your swf and have fun!
-Documentation on how to use scout is available on the net:
-  * http://www.adobe.com/devnet/scout/articles/adobe-scout-getting-started.html
-
-## Native target's (C++)
+## Native targets (C++)
 ### hxScout
  * Get it here: http://hxscout.com, it's free and doesn't even need registration!
 
@@ -62,3 +46,19 @@ Because of https://github.com/KTXSoftware/khamake/issues/45 you have to adjust s
 Start hxScout, then start your application and have fun!
 Documentation on how to use hxScout is available on the net:
   * http://hxscout.com/guide.html
+
+## Flash target
+### Adobe Scout
+  * Get it here: https://www.adobe.com/products/scout.html, it's free but requires registration on the Adobe site
+
+#### Setup
+Make sure port 7934 is open and unused. For basic instrumentation (Framerate, cpu usage, ...) no further setup is required. For more advanced instrumentation (Memory (de)allocation, Stage3d captures) edit your khafile.js.
+
+```js
+project.addDefine('advanced-telemetry');
+```
+
+#### Profiling and further reading
+Just start Scout, then start your swf and have fun!
+Documentation on how to use scout is available on the net:
+  * http://www.adobe.com/devnet/scout/articles/adobe-scout-getting-started.html
