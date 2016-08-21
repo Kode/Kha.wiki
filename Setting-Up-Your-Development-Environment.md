@@ -1,5 +1,8 @@
 ## Setting Up Your Development Environment
 
+### Setting up Kode Studio
+[Kode Studio](https://github.com/KTXSoftware/KodeStudio/releases) is tailor made for Kha, no setup needed.
+
 ### Setting up FlashDevelop
 [FlashDevelop](http://www.flashdevelop.org/) comes with Haxe support out of the box.
 Also khamake creates FlashDevelop projects automatically in the build subdirectory of your project.
