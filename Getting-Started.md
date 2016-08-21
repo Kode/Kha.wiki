@@ -14,10 +14,7 @@ Using Kode Studio is the easiest way of getting started with Kha, followed by th
 
 To get started with Kha and Kode Studio, download the build supported by your operating system:
 
-* [Linux (32-bit)](https://github.com/KTXSoftware/KodeStudio-linux32)
-* [Linux (64-bit)](https://github.com/KTXSoftware/KodeStudio-linux64)
-* [OSX](https://github.com/KTXSoftware/KodeStudio.app)
-* [Windows (32-bit)](https://github.com/KTXSoftware/KodeStudio-win32)
+[Download Kode Studio](https://github.com/KTXSoftware/KodeStudio/releases)
 
 From within Kode Studio, open an empty directory on your file system. Press `F1` to open the VSCode command palette, then search for and execute `Init Kha Project`. A project template should now be set up in your project directory.
 
