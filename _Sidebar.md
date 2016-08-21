@@ -15,6 +15,7 @@
       * [[System Defines]]
       * [[Profiling]]
     * [[Breaking Changes]]
+    * [[FAQ]]
     * __System targets__
       * [[HTML5]]
       * [[HTML5 (native)]]
