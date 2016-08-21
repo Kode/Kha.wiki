@@ -1,7 +1,7 @@
 ##Introduction
 Kha is a low level SDK for building games and media applications in a portable way. Think SDL, but super-charged.
 
-Based on the Haxe programming language and the Krafix shader-compiler it can cross-compile your code and optimize
+Based on the Haxe programming language and the krafix shader-compiler it can cross-compile your code and optimize
 your assets for even the most obscure systems.
 
 Kha is so portable, it can in fact run on top of other game engines and its generational graphics and audio API design
