@@ -15,11 +15,8 @@ Install the https://github.com/jcward/hxtelemetry library
 Edit your khafile.js to include hxtelemetry.
 ```js
 project.addLibrary('hxtelemetry');
-
-// WARNING: project.addKoreDefine is not implemented yet, see the 'Further setup' paragraph for a workaround
-
-// project.addKoreDefine('HXCPP_TELEMETRY');
-// project.addKoreDefine('HXCPP_STACK_TRACE');
+project.addCDefine('HXCPP_TELEMETRY');
+project.addCDefine('HXCPP_STACK_TRACE');
 ```
 And edit your application's sourcecode to initialize hxtelemetry.
 ```haxe
@@ -35,12 +32,6 @@ class Main {
     }
 }
 ```
-
-#### Further setup
-Because of https://github.com/KTXSoftware/khamake/issues/45 you have to adjust some prepocessor defines in your generated solution files afterwards
-  * how to do this is platform/IDE dependent so won't be explained here for now
-    * add 'HXCPP_TELEMETRY'
-    * add 'HXCPP_STACK_TRACE'
 
 #### Profiling and further reading
 Start hxScout, then start your application and have fun!
