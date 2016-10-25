@@ -64,3 +64,4 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[kha.simd]]
       * [[kha.vr]]
     * [[Managing Your Assets]]
+    * [[Feature Matrix]]
