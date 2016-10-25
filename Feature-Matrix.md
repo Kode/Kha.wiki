@@ -7,7 +7,7 @@ Legend:
 * \* - native target, e.g. Android native
 * \** - HTML5 Worker
 
-|                    | audio1 | audio2 | graphics1 | graphics2 | graphics4 | input | math | network | simd | vr |
+|                    | audio1 | audio2 | g1 | g2 | g4 | input | math | network | simd | vr |
 |--------------------|--------|--------|-----------|-----------|-----------|-------|------|---------|------|----|
 | Android            |    ✖   |        |     ✔     |     ✔     |     ✔     |   ✔   |   ✔  |         |      |    |
 | Android*           |    ✔   |        |     ✔     |     ✔     |     ✔     |   ✔   |   ✔  |         |   ✔  |    |
