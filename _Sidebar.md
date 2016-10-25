@@ -2,6 +2,7 @@
   * **Developer's Guide**
     * [[Introduction]]
       * [[Features]]
+      * [[Feature Matrix]]
       * [[Community]]
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
@@ -63,4 +64,3 @@
       * [[kha.simd]]
       * [[kha.vr]]
     * [[Managing Your Assets]]
-    * [[Feature Matrix]]
