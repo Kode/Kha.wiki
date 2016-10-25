@@ -63,3 +63,4 @@
       * [[kha.simd]]
       * [[kha.vr]]
     * [[Managing Your Assets]]
+    * [[Feature Matrix]]
