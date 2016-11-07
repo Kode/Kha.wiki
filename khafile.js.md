@@ -37,11 +37,15 @@ project.addShaders('Sources/Shaders/**');
 ```
 
 
-Set a Compiler Flag:
+Set a [Compiler Flag](http://old.haxe.org/doc/compiler#compilation-options):
+```
+project.addParameter('-dce full');
+```
+
+Set a Conditional Compililation Flag:
 ```
 project.addDefine('debug_collisions');
 ```
-
 
 Set the initial window size in flash and html5:
 ```
