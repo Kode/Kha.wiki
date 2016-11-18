@@ -1,10 +1,11 @@
-The Linux target creates a C++ and OpenGL based Code::Blocks project.
+The Linux target creates C++ and OpenGL or Vulkan based project files for Code::Blocks and CLion in addition to a makefile.
 
-Before compiling a project in Code::Blocks, you need to install some packages:
+For the C++ compilation to succeed you might need to install some additional packages. For Debian/Ubuntu based distributions this typically looks like:
 
 ```
-apt-get install libxinerama-dev
-apt-get install mesa-common-dev
-apt-get install libgl-dev
-apt-get install libasound2-dev
+sudo apt install g++
+sudo apt install libxinerama-dev
+sudo apt install mesa-common-dev
+sudo apt install libgl-dev
+sudo apt install libasound2-dev
 ```
