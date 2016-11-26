@@ -80,3 +80,8 @@ Set specific options for the iOS target:
 project.targetOptions.ios.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
 project.targetOptions.ios.organizationName = 'Your Awesome Organization';
 ```
+
+Set specific options for the HTML5 target:
+```
+project.targetOptions.html5.canvas_id = 'my-custom-canvas-id';
+```
