@@ -14,3 +14,8 @@ Download and install [Sublime Text](http://www.sublimetext.com) and [Package Con
 Use Package Control to install the **Haxe** package.
 
 To make autocomplete work, create a project with khamake, open the project directory in Sublime Text, expand the build folder, then right click the hxml file of your target and choose "Add haxe build file to project".
+
+### Setting up Atom
+Download and install [Atom](https://atom.io/). Go to settings, (`Ctrl-,`), navigate to the install tab. Search for and install the **haxe** package (by snowkit), language-haxe (by theRemix), and linter (by atom-community).
+
+To make autocomplete work, create a project with khamake, open the project directory in Atom, expand the build folder, then right click the hxml file of your target and choose "Set as active HXML file". You may need to do a full build through khamake, and will need to rebuild through terminal upon every asset, shader etc change. To build in atom (with asset etc changes), press `Ctrl-B`. The package `Terminal-plus` can integrate a terminal into atom.
