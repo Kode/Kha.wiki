@@ -8,3 +8,4 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Kha2D](https://github.com/KTXSoftware/Kha2D): A simple 2D engine built using Kha.
 - [Kala](https://github.com/hazagames/Kala): A 2D game engine powered by Kha.
 - [Wyngine](https://github.com/laxa88/wyngine): Barebones 2D game engine for Kha.
+- [Sdg](https://github.com/RafaelOliveira/Sdg): 2D Engine for Kha.
