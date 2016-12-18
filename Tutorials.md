@@ -1,5 +1,5 @@
 * [Kha Shmup Tutorial by Justin Hamilton](http://jamiltron.com/categories/khashmup/)
-* [Kha 3D Tutorials by Lubos Lenco](http://luboslenco.com/kha3d/)
+* [Kha 3D Tutorials by Lubos Lenco](https://github.com/luboslenco/kha3d_examples/wiki)
 * [Tutorial for Kha Framework by James Hofmann](http://htmlpreview.github.io/?https://raw.githubusercontent.com/triplefox/khaguide/master/build/book.html)
   * [Live demo](http://ludamix.com/games/khaguide/)
   * [GitHub](https://github.com/triplefox/khaguide)
