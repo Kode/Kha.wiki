@@ -1,4 +1,4 @@
-##Getting Started
+## Getting Started
 
 Kha supports multiple workflows:
 
@@ -7,7 +7,7 @@ Kha supports multiple workflows:
 
 Using Kode Studio is the easiest way of getting started with Kha, followed by the haxelib workflow. Using git is more robust and recommended when starting an actual project with Kha.
 
-#Kode Studio
+# Kode Studio
 
 [Kode Studio](https://github.com/KTXSoftware/KodeStudio) is a fork of [Visual Studio Code](https://code.visualstudio.com/). It is a portable cross-platform IDE optimized for Kha development that comes bundled with a version of Kha and useful extensions. It features debugging support based on VSCode's Chrome debugger, Haxe's JavaScript target, and a modified Kha HTML5 target.
 
