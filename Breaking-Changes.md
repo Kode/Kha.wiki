@@ -1,3 +1,4 @@
+* 2017-04-13: sys_* defines are now deprecated (but will be around for a little longer), instead use the new kha_* defines.
 * 2016-08-01: Please note that you need to update node.js to version 6.x if you encounter _[SyntaxError: Unexpected token =]_.
 * 2016-07-31: Cheer, Kode Studio 16.7.2 is here, fixes compatibility with latest khamake update.
 * 2016-07-31: Beware, tonight's khamake changes break Kode Studio support. Kode Studio update incoming later today...
