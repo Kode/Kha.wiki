@@ -5,6 +5,7 @@
   * [GitHub](https://github.com/triplefox/khaguide)
 * [Kha examples by Lewis Lepton](https://github.com/lewislepton/kha-examples)
 * [kha-tuts by hazagames](https://github.com/hazagames/kha-tuts)
+* [ashes999 blog posts about Kha](https://ashes999.github.io/learnhaxe/tag-Kha.html)
 
 ### Video tutorials
 
