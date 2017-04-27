@@ -7,82 +7,110 @@ project.addSources('Sources');
 
 resolve(project);
 ```
-This set the Assets and Source folders, and use the default configuration for other options.
+This set the Assets and Source folders, and uses the default configuration for other options.
 
-##Available options for the project:
-
+## Adding Assets
+### Basic
 Set the Assets folder:
-```
+```js
 project.addAssets('Assets/**');
 ```
 
+### Advanced
+khamake will flatten your directory structure during preprocessing.
+Suppose you have some non-unique files like map.txt in folder1 and folder2.
+Using the basic version will actually give you an error during preprocessing, as khamake will try to create ```kha.Assets.blobs.map_txt``` twice. To fix that, specify some patterns to actually keep the folder structure in the generated sources.
 
-Set the Source folder:
+Asset folder layout
 ```
+/assets
+   /folder1
+      map.txt
+   /folder2
+      map.txt
+```
+
+khafile.js 
+```js
+project.addAssets('assets/**', {
+    nameBaseDir: 'assets',
+    destination: '{dir}/{name}',
+    name: '{dir}/{name}'
+});
+```
+
+Now access them with
+```haxe
+kha.Assets.blobs.folder1_map_txt
+kha.Assets.blobs.folder2_map_txt
+```
+
+## Add a Source folder
+```js
 project.addSources('Sources');
 ```
 You can use multiple source folders, including external folders.
 
 
-Add a library to the project:
-```
+## Add a library to the project
+```js
 project.addLibrary('Kha2D');
 ```
 The library needs to be in a folder called 'Libraries' in the root of your project, or can be a haxelib library.
 
 
-Set a Shader folder:
-```
+## Add a Shader folder
+```js
 project.addShaders('Sources/Shaders/**');
 ```
 
 
-Set a [Compiler Flag](http://old.haxe.org/doc/compiler#compilation-options):
-```
+## Add a [Compiler Flag](http://old.haxe.org/doc/compiler#compilation-options)
+```js
 project.addParameter('-dce full');
 ```
 
-Set a Conditional Compililation Flag:
-```
+## Add a Conditional Compililation Flag
+```js
 project.addDefine('debug_collisions');
 ```
 
-Set the initial window size in flash and html5:
-```
+## Set the initial window size in flash and html5
+```js
 project.windowOptions.width = 1366;
 project.windowOptions.height = 768;
 ```  
 
 
-Set specific options for the flash target:
-```
+## Set specific options for the flash target
+```js
 project.targetOptions.flash.swfVersion = 11.6;
 project.targetOptions.flash.framerate = 42;
 project.targetOptions.flash.stageBackground = 'ff0000';
 ```
 
 
-Set specific options for the android-native target:
-```
+## Set specific options for the android-native target
+```js
 project.targetOptions.android_native.package = 'com.example.app';
 project.targetOptions.android_native.screenOrientation = 'portrait';
 ```
 
 
-Set specific options for the android (Java) target:
-```
+## Set specific options for the android (Java) target
+```js
 project.targetOptions.android.package = 'com.example.app';
 project.targetOptions.android.screenOrientation = 'portrait';
 ```
 
-Set specific options for the iOS target:
-```
+## Set specific options for the iOS target
+```js
 project.targetOptions.ios.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
 project.targetOptions.ios.organizationName = 'Your Awesome Organization';
 ```
 
-Set specific options for the HTML5 target:
-```
+## Set specific options for the HTML5 target
+```js
 project.targetOptions.html5.canvasId = 'my-custom-canvas-id';
 project.targetOptions.html5.scriptName = 'my-custom-script-name';
 project.targetOptions.html5.webgl = false;
