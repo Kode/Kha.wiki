@@ -18,7 +18,50 @@ Before you can use an asset you need to load it into memory, to do so you need t
 
 # Using the assets in your code
 To use your assets after they are loaded into memory, you just need to call Assets.<type of asset>.nameOfAsset.
+
 ## Add more assets
-Every time you add more assets you need to call make command.
-##Assets names
- The names shown in Assets are loaded using a macro and a json file in the "<build target>-resources" folder, so all assets names must respect variable/function naming rules. 
+Every time you add more assets you need to call khamake again.
+
+## Assets names
+ The names shown in Assets are loaded using a macro and a json file in the "<build target>-resources" folder, so all assets names must respect variable/function naming rules.
+
+Normally khamake will flatten all assets paths and dump everything in the root folder.
+This will also cause issues if you have multiple assets with the same name in different directories.
+The following won't work as khamake will complain about duplicate ```tiles.png```.
+
+```
+/assets
+    /map1
+        tiles.png
+    /map2
+        tiles.png
+```
+
+To prevent this issue and keep the paths, add assets like this:
+
+```js
+project.addAssets('assets/**', { nameBaseDir: 'assets', destination: '{dir}/{name}', name: '{dir}/{name}' });
+```
+
+You can now access them with ```kha.Assets.images.map1_tiles``` or ```kha.Assets.images.map2_tiles```
+The separator for subdirectories is an underscore ```_```.
+
+### Issues
+A minor issue with this procedure is that assets in the root folder will get a superfluous underscore added, so keep that in mind until it's fixed.
+```
+/assets/parrot.png
+```
+
+is accessed with
+```
+kha.Assets.images._parrot
+```
+
+## Asset conversion
+It's possible to modify your assets at build time!
+
+### Resize images
+
+```js
+project.addAssets('assets/**', { scale: 0.5 });
+```
