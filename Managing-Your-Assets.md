@@ -46,17 +46,6 @@ project.addAssets('assets/**', { nameBaseDir: 'assets', destination: '{dir}/{nam
 You can now access them with ```kha.Assets.images.map1_tiles``` or ```kha.Assets.images.map2_tiles```
 The separator for subdirectories is an underscore ```_```.
 
-### Issues
-A minor issue with this procedure is that assets in the root folder will get a superfluous underscore added, so keep that in mind until it's fixed.
-```
-/assets/parrot.png
-```
-
-is accessed with
-```
-kha.Assets.images._parrot
-```
-
 ## Asset conversion
 It's possible to modify your assets at build time!
 
