@@ -40,7 +40,11 @@ The following won't work as khamake will complain about duplicate ```tiles.png``
 To prevent this issue and keep the paths, add assets like this:
 
 ```js
-project.addAssets('assets/**', { nameBaseDir: 'assets', destination: '{dir}/{name}', name: '{dir}/{name}' });
+project.addAssets('assets/**', {
+     nameBaseDir: 'assets',
+     destination: '{dir}/{name}',
+     name: '{dir}/{name}'
+});
 ```
 
 You can now access them with ```kha.Assets.images.map1_tiles``` or ```kha.Assets.images.map2_tiles```
