@@ -40,7 +40,8 @@ Documentation on how to use hxScout is available on the net:
 
 ## Flash target
 ### Adobe Scout
-  * Get it here: https://www.adobe.com/products/scout.html, it's free but requires registration on the Adobe site
+  * Get it here if you already use Create Cloud: https://www.adobe.com/products/scout.html, it's free but requires registration on the Adobe site
+  * Get it here as direct download without registration: http://prodesigntools.com/adobe-cc-2018-direct-download-links.html
 
 #### Setup
 Make sure port 7934 is open and unused. For basic instrumentation (Framerate, cpu usage, ...) no further setup is required. For more advanced instrumentation (Memory (de)allocation, Stage3d captures) edit your khafile.js.
