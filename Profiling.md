@@ -1,5 +1,10 @@
 Your app is running slow or allocates ton's on memory, well it's time to profile it!
 
+## HTML5 target
+### Chrome
+You can use chrome's developer tools to profile your application
+ * More information here: https://developer.chrome.com/devtools.
+
 ## Native targets (C++)
 ### hxScout
  * Get it here: http://hxscout.com, it's free and doesn't even need registration!
