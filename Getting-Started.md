@@ -9,11 +9,11 @@ Using Kode Studio is the easiest way of getting started with Kha, followed by th
 
 # Kode Studio
 
-[Kode Studio](https://github.com/KTXSoftware/KodeStudio) is a fork of [Visual Studio Code](https://code.visualstudio.com/). It is a portable cross-platform IDE optimized for Kha development that comes bundled with a version of Kha and useful extensions. It features debugging support based on VSCode's Chrome debugger, Haxe's JavaScript target, and a modified Kha HTML5 target.
+[Kode Studio](https://github.com/Kode/KodeStudio) is a fork of [Visual Studio Code](https://code.visualstudio.com/). It is a portable cross-platform IDE optimized for Kha development that comes bundled with a version of Kha and useful extensions. It features debugging support based on VSCode's Chrome debugger, Haxe's JavaScript target, and a modified Kha HTML5 target.
 
 To get started with Kha and Kode Studio, download the build supported by your operating system:
 
-[Download Kode Studio](https://github.com/KTXSoftware/KodeStudio/releases)
+[Download Kode Studio](https://github.com/Kode/KodeStudio/releases)
 
 From within Kode Studio, open an empty directory on your file system. Press `F1` to open the VSCode command palette, then search for and execute `Init Kha Project`. A project template should now be set up in your project directory.
 
@@ -51,13 +51,13 @@ Even the Haxe compiler itself is just a submodule.
 
 If you want to add Kha as a submodule for your git project just use
 <pre lang="bash">
-git submodule add https://github.com/KTXSoftware/Kha
+git submodule add https://github.com/Kode/Kha
 git submodule update --init --recursive
 </pre>
 
-You can also clone the [Empty project](https://github.com/KTXSoftware/Empty) and start from it!
+You can also clone the [Empty project](https://github.com/Kode/Empty) and start from it!
 <pre lang="bash">
-git clone --recursive https://github.com/KTXSoftware/Empty.git
+git clone --recursive https://github.com/Kha/Empty.git
 </pre>
 
 
