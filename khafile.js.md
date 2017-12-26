@@ -75,6 +75,11 @@ project.addParameter('-dce full');
 project.addDefine('debug_collisions');
 ```
 
+## Set Main file
+```js
+project.addParameter('-main Main');
+```
+
 ## Set the initial window size in flash and html5
 ```js
 project.windowOptions.width = 1366;
