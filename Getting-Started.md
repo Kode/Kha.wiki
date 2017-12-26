@@ -55,7 +55,7 @@ git submodule add https://github.com/Kode/Kha
 git submodule update --init --recursive
 </pre>
 
-You can also clone the [Empty project](https://github.com/Kode/Empty) and start from it - but make sure to update Kha afterwards (see below).
+You can also clone the [Empty project](https://github.com/Kha-Samples/Empty) and start from it - but make sure to update Kha afterwards (see below).
 <pre lang="bash">
 git clone --recursive https://github.com/Kha-Samples/Empty.git
 </pre>
