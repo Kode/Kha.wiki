@@ -55,12 +55,6 @@ git submodule add https://github.com/Kode/Kha
 git submodule update --init --recursive
 </pre>
 
-You can also clone the [Empty project](https://github.com/Kode/Empty) and start from it!
-<pre lang="bash">
-git clone --recursive https://github.com/Kha/Empty.git
-</pre>
-
-
 ***Using Kha from one place***
 
 If you want to use only one clone of the Kha repository for all of your projects, you can clone Kha in a place in your system, and use this path when use Kha, like `node <kha-path>/make`. To get things easier, create a batch file or script with the complete command.  
