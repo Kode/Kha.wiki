@@ -57,7 +57,8 @@ You can use multiple source folders, including external folders.
 project.addLibrary('Kha2D');
 ```
 The library needs to be in a folder called 'Libraries' in the root of your project, or can be a haxelib library.
-You may also define your own libraries folder with
+
+You may also define your own libraries folder with:
 
 ```js
 project.localLibraryPath = 'libs';
