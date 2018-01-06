@@ -63,7 +63,11 @@ You may also define your own libraries folder with:
 ```js
 project.localLibraryPath = 'libs';
 ```
-
+## Add a subproject
+```js
+project.addProject(pathToProject);
+```
+khamake can integrate other Kha projects, it will parse their khafiles and include all sources, shaders and assets.
 
 ## Add a Shader folder
 ```js
