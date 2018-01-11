@@ -74,7 +74,7 @@ khamake can integrate other Kha projects, it will parse their khafiles and inclu
 project.addShaders('Sources/Shaders/**');
 ```
 
-## Add a [Compiler Flag](http://old.haxe.org/doc/compiler#compilation-options)
+## Add a [Compiler Flag](https://haxe.org/manual/compiler-usage.html)
 ```js
 project.addParameter('-dce full');
 project.addParameter('-main Main');
