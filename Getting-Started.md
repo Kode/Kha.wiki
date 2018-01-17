@@ -108,7 +108,7 @@ git submodule foreach --recursive git pull origin master
 <pre lang="bash">
 git pull origin master
 </pre>
-* Within [**Kode Studio**](https://github.com/Kode/KodeStudio), go to `Preferences > Settings
+* Within [**Kode Studio**](https://github.com/Kode/KodeStudio), go to `Preferences > Settings`
 * Type in the path to where Kha has been installed. Example:
 <pre lang="bash">
 "kha.khaPath": "/usr/local/lib/kha"
