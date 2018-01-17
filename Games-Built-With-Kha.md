@@ -7,7 +7,7 @@ Feel welcome to showcase your Kha powered games!
 [![Game](http://luboslenco.com/castlesiege/images/header.png)](http://luboslenco.com/castlesiege/)
 
 
-[![Game](https://lewislepton.com/assets/images/games/kittencrusher.gif)](https://lewislepton.com/games/kittencrusher/)
+[![Game](https://lewislepton.com/assets/images/gamejam/kittencrusher.gif)](https://lewislepton.com/games/kittencrusher/)
   
   
 [A list with others games made with Kha](https://github.com/RafaelOliveira/GamesMadeWithKha)
