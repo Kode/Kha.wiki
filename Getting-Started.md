@@ -91,27 +91,17 @@ git pull origin master
 otherwise only the submodules of Kha would be updated. 
 
 # Quick Setup
-These are steps on using Kha from one directory & then pointing too it within Kode Studio. So we can use the most up to date version of Kha
-* Install [**NodeJS**](https://nodejs.org)
-* Choose location where you want Kha to install. This can be either somewhere public or kept hidden. The hidden location do still need to be writeable
+These are steps on using Kha from one directory & then pointing to it within Kode Studio. So we can use the most up to date version of Kha
+* Install [**NodeJS**](https://nodejs.org) (this is optional and only required if you want to use Kha from the command line)
+* Choose a location where you want Kha to install. This can be either somewhere public or kept hidden but the location needs to be writeable.
 * Point your command line/terminal to your chosen folder
 * Input this:
 <pre lang="bash">
 git clone --recursive https://github.com/Kode/Kha.git
 </pre>
-* In the command line/terminal, point it to the created Kha folder
-* Input this:
-<pre lang="bash">
-git submodule foreach --recursive git pull origin master
-</pre>
-* Input this:
-<pre lang="bash">
-git pull origin master
-</pre>
 * Within [**Kode Studio**](https://github.com/Kode/KodeStudio), go to `Preferences > Settings`
 * Type in the path to where Kha has been installed. Example:
 <pre lang="bash">
-"kha.khaPath": "/usr/local/lib/kha"
+"kha.khaPath": "/my/path/to/kha"
 </pre>
-You can now use the git clone version of Kha.
-If you need to update & always stay on top with Kha releases, check the **Updating Kha** section above
+Kode Studio will from now on use your manually downloaded version of Kha which you can keep up to date via the method described in the **Updating Kha** section above.
