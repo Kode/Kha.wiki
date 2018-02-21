@@ -15,6 +15,7 @@
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
       * [[Profiling]]
+      * [[Managing Your Assets]]
     * [[Breaking Changes]]
     * [[FAQ]]
     * __System targets__
@@ -63,4 +64,3 @@
       * [[kha.network]]
       * [[kha.simd]]
       * [[kha.vr]]
-    * [[Managing Your Assets]]
