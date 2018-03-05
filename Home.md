@@ -7,7 +7,6 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[Community]]
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
-      * [[Differences to OpenFL|OpenFL]]
     * [[Getting Started]]
       * [[Setting Up an IDE or Editor]]
       * [[Examples]]
