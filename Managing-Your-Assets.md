@@ -8,7 +8,7 @@ The same analogy works for image files.
 ## Expected formats
 khamake expects the assets to be in this formats:
 * Images: png, jpg, hdr
-* Sounds: wav (sample rate:44100Hz 16 bit)
+* Sounds: wav (sample rate: 44100Hz 16 bit)
 * Videos: mp4
 
 Any other format will not be changed and will be available in your code through Assets.blobs as Blob.
@@ -49,9 +49,6 @@ project.addAssets('assets/**', {
 
 You can now access them with ```kha.Assets.images.map1_tiles``` or ```kha.Assets.images.map2_tiles```
 The separator for subdirectories is an underscore ```_```.
-
-## Asset conversion
-It's possible to modify your assets at build time!
 
 ### Resize images
 
