@@ -6,7 +6,6 @@
       * [[Community]]
       * [[Games Built With Kha]]
       * [[Engines using Kha]]
-      * [[Differences to OpenFL|OpenFL]]
     * [[Getting Started]]
       * [[Setting Up an IDE or Editor]]
       * [[Examples]]
