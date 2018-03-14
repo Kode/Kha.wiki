@@ -65,9 +65,9 @@ project.localLibraryPath = 'libs';
 ```
 ## Add a subproject
 ```js
-project.addProject(pathToProject);
+await project.addProject(pathToProject);
 ```
-khamake can integrate other Kha projects, it will parse their khafiles and include all sources, shaders and assets.
+khamake can integrate other Kha projects, it will parse their khafiles and include all sources, shaders and assets. Be aware that addProject is asynchronous - use await to synchronize execution.
 
 ## Add a Shader folder
 ```js
