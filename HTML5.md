@@ -54,30 +54,6 @@ class Main {
 }
 ```
 
-In this case, System.windowWidth()/System.windowHeight() will always return the current size of the user's viewport.
-
-# Block browser hotkeys
-
-If you want to implement your own hotkeys (like Ctrl-S), you can lock the standards by calling this function after `System.init` call:
-
-```haxe
-//import kha.SystemImpl;
-
-static inline function block_hotkeys():Void {
-	#if (kha_html5 && js)
-	var keyDown = SystemImpl.khanvas.onkeydown;
-	SystemImpl.khanvas.onkeydown = function(e) {
-		e.preventDefault();
-		keyDown(e);
-	}
-		
-	var keyPress = SystemImpl.khanvas.onkeypress;
-	SystemImpl.khanvas.onkeypress = function(e) {
-		e.preventDefault();
-		keyPress(e);
-	}
-	#end
-}
-```
+In this case, `System.windowWidth()`/`System.windowHeight()` will always return the current size of the user's viewport.
 
 Please note that Kha also provides a C++ based HTML5-Native backend.
