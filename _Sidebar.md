@@ -49,7 +49,7 @@
       * [[Stage3D]]
     * [[A Simple Kha Game]]
       * [[Extending the Simple Game]]
-    * [[Documentation|http://api.kha.ktxsoftware.com/]]
+    * [[Documentation|http://api.kha.tech]]
     * [[API package descriptions|Apis]]
       * [[kha]]
       * [[kha.audio1]]
