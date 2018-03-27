@@ -1,36 +1,36 @@
-##Features
-
-***Kha Features***
-* Great performance in different target devices
-* Generational graphical API design
-* Generational audio API design
-* Support super fast 2D graphics
-* Support high end 3D graphics
-* Can run on top of other game engines
-* Support GLSL shaders
-
-
-***Even more Features***
+### Features
+* Great performance on each platform.
+* Generational graphical/audio API design.
+* Hardware accelerated 2D and high-end 3D graphics. Fallback support (i.e. html5 canvas).
+* Can run on top of other game engines (i.e. Unity3D).
+* Write shaders in GLSL and cross-compile to target specific shaders.
 * Kha apps can also be compiled to C# or Java libraries
-* Only one way to do things
-* No legacy code
-* Support for VR technology
-* Networking multiplayer support
+* Flexible and robust backend system. Adding your own takes little effort and is straight forward.
+* One API for all platforms!
+* Support for VR technology (W.I.P).
+* Networking multiplayer support (W.I.P).
+* Dedicated IDE : Kode Studio.
 
-
-***Platforms supported by Kha***
-* HTML5 (Canvas or WebGL)
-* Flash
-* Windows (Direct3D 9, Direct3D 11 or OpenGL)
-* OSX
-* Linux
-* Android
-* iOS (OpenGL or Metal)
+### Supported platforms
+* HTML5 (WebGL 2, WebGL and canvas)
+* Windows (Direct3D 12, Direct3D 11, Direct3D 9, Vulkan or OpenGL)
+* Universal Windows Platform (Direct3D 12 or Direct3D 11)
+* macOS (Metal or OpenGL)
+* Linux (Vulkan or OpenGL)
+* Android (via C++ or via Java)
+* iOS (Metal or OpenGL)
+* tvOS
+* Raspberry Pi
+* PlayStation 4
+* Xbox One
+* Nintendo Switch
 * Tizen
+* Flash
 * Unity 3D
-* PlayStation Vita (PlayStationMobile)
-* Xbox 360 (XNA)
+* Node.js (for automatically created server versions)
+* Java and AWT
+* C# and Windows Presentation Foundation
 
-![Game](http://robdangero.us/wwx2015/slide40.png)
+![Game](https://i.imgur.com/DUOeLIn.jpg)
 
 The complete structure of Kha looks something like this.
