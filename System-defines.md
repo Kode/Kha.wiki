@@ -17,9 +17,9 @@ If using more than one at a time, you can use the `||` operator like so:
 You can also string them together using `#elseif` like so:
 ```
 #if (kha_android || kha_ios)
-///do some code
+///do some code for iOS/Android
 #elseif kha_html5
-///do some code
+///do some code for html5
 #end
 ```
 
