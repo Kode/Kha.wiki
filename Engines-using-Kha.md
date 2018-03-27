@@ -1,5 +1,5 @@
-In addition to making games Kha has been used as well for a few game engines!
-So if Kha is still too low level for you, or you are used to another engine check our list and you may find one that fit your needs!
+In addition to making games Kha has been used as well for a few game engines.
+So if Kha is still too low level for you, or you are used to another engine check our list and you may find one that fits your needs.
 
 - [Armory](https://github.com/luboslenco/armory): 3D game engine that integrates into Blender.
 - [KhaPunk](https://bitbucket.org/stalei/khapunk): Port of HaxePunk/FlashPunk to Kha.
