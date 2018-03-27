@@ -33,7 +33,6 @@
       * [[Flash]]
       * [[Node.js]]
       * [[Unity]]
-      * [[XNA]]
       * [[PlayStation Mobile]]
       * [[Java]]
       * [[WPF]]
