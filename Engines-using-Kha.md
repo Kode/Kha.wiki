@@ -9,20 +9,22 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Wyngine](https://github.com/laxa88/wyngine): Barebones 2D game engine for Kha.
 - [Sdg](https://github.com/RafaelOliveira/Sdg): 2D Engine for Kha.
 - [Micro](https://github.com/RafaelOliveira/Micro): Small 2d engine inspired by Pico-8
+- [Plume](https://github.com/RafaelOliveira/Plume): 2D game engine for Kha
+- [Mobile](https://github.com/RafaelOliveira/Mobile): Library to manage mobile games in Kha
 - [n4](https://github.com/0xFireball/n4): n4 is a minimal Kha-powered 2D engine.
 - [n4e](https://github.com/0xFireball/n4e): n4 extension library
 - [Cranberry](https://github.com/sourcreme/Cranberry): Haxe game framework
-- [Plume](https://github.com/RafaelOliveira/Plume): 2D game engine for Kha
 - [Bogen](https://github.com/caiopsouza/bogen): Small utility library and framework for building games with Kha
 - [Mokha](https://github.com/dstrekelj/mokha): 2D game development framework
 - [Khambe](https://github.com/sourcreme/khambe): Port of Flambe working in Kha
 - [Kvell2D](https://github.com/gmisail/Kvell2D/tree/master/src/kvell2D): 2D game engine written in Haxe & Kha
 - [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
 
-## Engines examples
+## Engine examples
 - [Sdg Showcase](https://github.com/RafaelOliveira/sdg-showcase): Showcase for Sdg
 - [Sdg Samples](https://github.com/RafaelOliveira/sdg-samples): Sdg samples
 - [Micro Samples](https://github.com/RafaelOliveira/Micro-Samples): Samples for the Micro engine
 - [Plume Samples](https://github.com/RafaelOliveira/plume-samples): Plume samples
 - [n4 Spaceworld](https://github.com/0xFireball/squareworld_n4): squareworld clone made with n4
 - [n4 SuperBoats](https://github.com/0xFireball/SuperBoats): boat game made with n4
+- [bioDigit](https://github.com/melonin/bioDigit-Kala): bioDigit remade in Kha
