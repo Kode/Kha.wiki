@@ -9,6 +9,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Kala](https://github.com/hazagames/Kala): A 2D game engine powered by Kha.
 - [Wyngine](https://github.com/laxa88/wyngine): Barebones 2D game engine for Kha.
 - [Sdg](https://github.com/RafaelOliveira/Sdg): 2D Engine for Kha.
+- [Micro](https://github.com/RafaelOliveira/Micro) Small 2d engine inspired by Pico-8
 - [n4](https://github.com/0xFireball/n4): n4 is a minimal Kha-powered 2D engine.
 - [Cranberry](https://github.com/sourcreme/Cranberry) Haxe game framework
 - [Plume](https://github.com/RafaelOliveira/Plume) 2D game engine for Kha
