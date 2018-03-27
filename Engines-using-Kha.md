@@ -9,5 +9,11 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Kala](https://github.com/hazagames/Kala): A 2D game engine powered by Kha.
 - [Wyngine](https://github.com/laxa88/wyngine): Barebones 2D game engine for Kha.
 - [Sdg](https://github.com/RafaelOliveira/Sdg): 2D Engine for Kha.
-- [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
 - [n4](https://github.com/0xFireball/n4): n4 is a minimal Kha-powered 2D engine.
+- [Cranberry](https://github.com/sourcreme/Cranberry) Haxe game framework
+- [Plume](https://github.com/RafaelOliveira/Plume) 2D game engine for Kha
+- [Bogen](https://github.com/caiopsouza/bogen) Small utility library and framework for building games with Kha
+- [Mokha](https://github.com/dstrekelj/mokha) 2D game development framework
+- [Khambe](https://github.com/sourcreme/khambe) Port of Flambe working in Kha
+- [Kvell2D](https://github.com/gmisail/Kvell2D/tree/master/src/kvell2D) 2D game engine written in Haxe & Kha
+- [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
