@@ -13,11 +13,13 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Mobile](https://github.com/RafaelOliveira/Mobile): Library to manage mobile games in Kha
 - [n4](https://github.com/0xFireball/n4): n4 is a minimal Kha-powered 2D engine.
 - [n4e](https://github.com/0xFireball/n4e): n4 extension library
+- [pfft](https://github.com/sourcreme/pfft): Game engine learning project
 - [Cranberry](https://github.com/sourcreme/Cranberry): Haxe game framework
 - [Bogen](https://github.com/caiopsouza/bogen): Small utility library and framework for building games with Kha
 - [Mokha](https://github.com/dstrekelj/mokha): 2D game development framework
 - [Khambe](https://github.com/sourcreme/khambe): Port of Flambe working in Kha
-- [Kvell2D](https://github.com/gmisail/Kvell2D/tree/master/src/kvell2D): 2D game engine written in Haxe & Kha
+- [Kvell2D](https://github.com/gmisail/Kvell2D): 2D game engine written in Haxe & Kha
+- [Core](https://github.com/twinspire/Core): Provides the very basic of application building based on Kha
 - [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
 
 ## Engine examples
@@ -28,3 +30,6 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [n4 Spaceworld](https://github.com/0xFireball/squareworld_n4): squareworld clone made with n4
 - [n4 SuperBoats](https://github.com/0xFireball/SuperBoats): boat game made with n4
 - [bioDigit](https://github.com/melonin/bioDigit-Kala): bioDigit remade in Kha
+- [rainyShmup](https://github.com/sourcreme/rainyShmup): Making a Simple Shmup with Pfft
+- [rainyShooter](https://github.com/sourcreme/rainyShooter): Sample game using Pfft
+- [Mokha Samples](https://github.com/dstrekelj/mokha-samples): Mokha samples
