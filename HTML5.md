@@ -4,8 +4,6 @@ For a simple project build enough to execute `node Kha/make html5`.
 But some browsers do not allow you to open a project outside the server, so you can create a local server using khamake:
 `node Kha/make --server`.
 
-Or with one line: `node Kha/make html5 --server`.
-
 And open http://localhost:8080 in browser (8080 is default khamake port). You can set custom port with `--port 1234`.
 
 Also check specific khamake options for the HTML5 target [here](https://github.com/Kode/Kha/wiki/khafile.js#set-specific-options-for-the-html5-target).
