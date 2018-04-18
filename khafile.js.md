@@ -126,7 +126,10 @@ project.targetOptions.android.screenOrientation = 'portrait';
 ```js
 project.targetOptions.ios.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
 project.targetOptions.ios.organizationName = 'Your Awesome Organization';
+project.targetOptions.ios.developmentTeam = 'XXXXXXXXXX';
 ```
+
+(to find your development team ID, visit https://developer.apple.com/account/#/membership and use the alphanumeric code under **Team ID**)
 
 ## Set specific options for the HTML5 target
 ```js
