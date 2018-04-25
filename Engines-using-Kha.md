@@ -25,6 +25,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
 
 ## Engine examples
+- [Gecko2D Examples](https://github.com/Nazariglez/Gecko2D/tree/master/examples): Examples for Gecko2D
 - [Sdg Showcase](https://github.com/RafaelOliveira/sdg-showcase): Showcase for Sdg
 - [Sdg Samples](https://github.com/RafaelOliveira/sdg-samples): Sdg samples
 - [Micro Samples](https://github.com/RafaelOliveira/Micro-Samples): Samples for the Micro engine
