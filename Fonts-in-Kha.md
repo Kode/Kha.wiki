@@ -1,4 +1,3 @@
-# Using fonts in Kha
 
 ## Using fonts in Kha
 To use an external font in Kha you first need to load the font in question, like any other asset. Then after loading it you will be able to access it by calling `Assets.fonts.myfontname`; considering that the name of your font is myfontname.ttf.
