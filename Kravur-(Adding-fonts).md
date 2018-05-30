@@ -1,28 +1,27 @@
-#Kravur (Adding fonts) - *outdated information*
+# Using fonts in Kha
 
-## Generate the font file
-Kravur is used to add fonts to your application. You can find it in Kha/Tools/Kravur.
-In order to use it you need to use the terminal or CMD.
+## Using fonts in Kha
+To use an external font in Kha you first need to load the font in question, like any other asset. Then after loading it you will be able to access it by calling `Assets.fonts.myfontname`; considering that the name of your font is myfontname.ttf.
 
+
+## Loading the font
+You will need to place the font file in the Assets folder and then load it in the project by doing this:
+Main.hx
 `
-./kravur-osx myfont.ttf 12 myfont12.kravur
-`
+import kha.Assets
+import kha.Font
 
-Kravur file have the following naming convention: fontname#Bold#ItalicSize.kravur
-But inside the code you just need to use *fontname*, also #Bold and #Italic parts are optional.
-
-
-## Adding the font to the project
-You will need to place the previous file it in the Assets folder and then add it to project.kha in the assets part like:
-
-	{
-		"type": "blob",
-		"file": "myfont12.kravur",
-		"name": "myfont12.kravur"
+        public static function main() {
+		System.init({title: "Project", width: 1024, height: 768}, function () {
+			Assets.loadFont('Aclonica_Regular',whenImDone);
+		});
 	}
+	public static function whenImDone(f:Font): Void {
+		new Project();
+	}
+`
+The reason of loading at the start of the project is that you will probably need to access the font in your project and if you call the load just before the new of your project, you will encounter an error since the asset loading and the new calls are concurrent calls. The whenImDone function here solves the issue, and calls the start of the Project when the font is finished loading so you can use the font without faults in that project. 
 
+## Other ways of loading a font
+In Kha there is another way of loading assets in general. Basically you can do `Assets.loadEverything(whenImDone)` which is a valid solution when you have all your assets in the /Assets folder but it is not  advised to use this method with projects with a lot of assets since that can fill your RAM up. 
 
-## Using the font inside the Kha
-For using in Kha you just need to do something like this:
-
-	font = Loader.the.loadFont("myfont", new FontStyle(false, false, false), 12);
