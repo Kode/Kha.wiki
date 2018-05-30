@@ -7,7 +7,8 @@ To use an external font in Kha you first need to load the font in question, like
 You will need to place the font file in the Assets folder and then load it in the project by doing this:
 Main.hx
 
-``
+***
+
 	import kha.Assets
 	import kha.Font
 
@@ -20,7 +21,8 @@ Main.hx
 			new Project();
 		}
 
-``
+***
+
 The reason of loading at the start of the project is that you will probably need to access the font in your project and if you call the load just before the new of your project, you will encounter an error since the asset loading and the new calls are concurrent calls. The whenImDone function here solves the issue, and calls the start of the Project when the font is finished loading so you can use the font without faults in that project. 
 
 ## Other ways of loading a font
