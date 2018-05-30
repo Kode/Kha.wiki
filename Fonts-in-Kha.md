@@ -7,7 +7,7 @@ To use an external font in Kha you first need to load the font in question, like
 You will need to place the font file in the Assets folder and then load it in the project by doing this:
 ***
 
-Main.hx
+        Main.hx
 	import kha.Assets
 	import kha.Font
 
