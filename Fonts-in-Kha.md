@@ -10,14 +10,14 @@ Main.hx
 import kha.Assets
 import kha.Font
 
-        public static function main() {
-		System.init({title: "Project", width: 1024, height: 768}, function () {
-			Assets.loadFont('Aclonica_Regular',whenImDone);
-		});
-	}
-	public static function whenImDone(f:Font): Void {
-		new Project();
-	}
+public static function main() {
+	System.init({title: "Project", width: 1024, height: 768}, function () {
+		Assets.loadFont("Aclonica_Regular",whenImDone);
+	});
+}
+public static function whenImDone(f:Font): Void {
+	new Project();
+}
 `
 The reason of loading at the start of the project is that you will probably need to access the font in your project and if you call the load just before the new of your project, you will encounter an error since the asset loading and the new calls are concurrent calls. The whenImDone function here solves the issue, and calls the start of the Project when the font is finished loading so you can use the font without faults in that project. 
 
