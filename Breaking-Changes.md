@@ -1,4 +1,5 @@
-* 2018-01-21: NodeJS version was changed to 8.9+
+* 2018-06-07: fontGlyphs is now static, access it ala kha.graphics2.Graphics.fontGlyhs.
+* 2018-01-21: NodeJS version was changed to 8.9+.
 * 2017-06-23: The keyboard API changed very slightly again - KeyCode instead of Int for the keyUp/Down parameter. Sorry.
 * 2017-06-02: The Keyboard API changed slightly. Use the keyPress callback for actual text input, keyUp/Down only send kha.input.KeyCodes.
 * 2017-04-13: sys_* defines are now deprecated (but will be around for a little longer), instead use the new kha_* defines.
