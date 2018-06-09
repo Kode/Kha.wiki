@@ -26,7 +26,7 @@ To use Kha's git based workflow you need [git](http://git-scm.com) and [node](ht
 
 To create a new Kha project run `node /path/to/Kha/make --init` inside of an empty directory. Now you can create some project files using for example `node /path/to/Kha/make` (which will create a project for the system you're currently running) or `node /path/to/Kha/make html5` (html5 projects compile and run very fast). Project files are by default created inside of a build subdirectory.
 
-When using Windows you will eventually have to install Microsoft's dxwebsetup.exe. This is included in Kha's Kore/Tools/krafix subdirectory.
+When using Windows and the Direct3D9 backend (by default it uses a Direct3D11 backend) you will eventually have to install Microsoft's dxwebsetup.exe. This is included in Kha's Kore/Tools/krafix subdirectory.
 
 ***Installing NodeJS***
 
