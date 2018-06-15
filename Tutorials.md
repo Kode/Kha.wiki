@@ -13,3 +13,14 @@
 * [Implementing a Raspberry Pi Target - Part 1 by Robert Konrad](https://www.youtube.com/watch?v=U6pKy0IWN6c)
 * [Implementing a Raspberry Pi Target - Part 2 by Robert Konrad](https://www.youtube.com/watch?v=MkCsyq5gycU)
 * [Kha Tutorial Series by Lewis Lepton](https://www.youtube.com/playlist?list=PL4neAtv21WOmmR5mKb7TQvEQHpMh1h0po)
+
+
+### Haxe Summit Videos
+## 2016
+* https://www.youtube.com/watch?v=e8zbyyA3M5w
+* https://www.youtube.com/watch?v=0Oyk4CmZ2XY
+## 2017
+* https://www.youtube.com/watch?v=fkMMVysouDI
+## 2018
+* https://www.youtube.com/watch?v=yJMwTOtRU8g
+* https://www.youtube.com/watch?v=Yj11-ybVABA
