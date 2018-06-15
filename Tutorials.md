@@ -17,12 +17,12 @@
 
 ### Haxe Summit Videos
 ## 2015
-* https://www.youtube.com/watch?v=vGQjlfq7BwI
+* ["Kha" by Robert Konrad](https://www.youtube.com/watch?v=vGQjlfq7BwI)
 ## 2016
-* https://www.youtube.com/watch?v=e8zbyyA3M5w
-* https://www.youtube.com/watch?v=0Oyk4CmZ2XY
+* ["Kha returns" by Robert Konrad](https://www.youtube.com/watch?v=e8zbyyA3M5w)
+* [Kha workshop with Robert Konrad](https://www.youtube.com/watch?v=0Oyk4CmZ2XY)
 ## 2017
-* https://www.youtube.com/watch?v=fkMMVysouDI
+* [Kha Forever - Robert Konrad](https://www.youtube.com/watch?v=fkMMVysouDI)
 ## 2018
-* https://www.youtube.com/watch?v=yJMwTOtRU8g
-* https://www.youtube.com/watch?v=Yj11-ybVABA
+* [Kha & OpenFL - Robert Konrad](https://www.youtube.com/watch?v=yJMwTOtRU8g)
+* [Code Along with Kha - Robert Konrad](https://www.youtube.com/watch?v=Yj11-ybVABA)
