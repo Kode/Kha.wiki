@@ -11,18 +11,14 @@
 
 * [Kha Tutorial Series by Lewis Lepton](https://www.youtube.com/playlist?list=PL4neAtv21WOmmR5mKb7TQvEQHpMh1h0po)
 * [Live Game by Skyler Parr](https://www.youtube.com/playlist?list=PL6F_5y-xGOqP8ZhKe3zvJEZbs7ar1TKJ6)
-* [Implementing a Raspberry Pi Target - Part 1 by Robert Konrad](https://www.youtube.com/watch?v=U6pKy0IWN6c)
-* [Implementing a Raspberry Pi Target - Part 2 by Robert Konrad](https://www.youtube.com/watch?v=MkCsyq5gycU)
 
-
-### Haxe Summit Videos
-## 2015
-* ["Kha" by Robert Konrad](https://www.youtube.com/watch?v=vGQjlfq7BwI)
-## 2016
-* ["Kha returns" by Robert Konrad](https://www.youtube.com/watch?v=e8zbyyA3M5w)
-* [Kha workshop with Robert Konrad](https://www.youtube.com/watch?v=0Oyk4CmZ2XY)
-## 2017
-* [Kha Forever - Robert Konrad](https://www.youtube.com/watch?v=fkMMVysouDI)
-## 2018
-* [Kha & OpenFL - Robert Konrad](https://www.youtube.com/watch?v=yJMwTOtRU8g)
-* [Code Along with Kha - Robert Konrad](https://www.youtube.com/watch?v=Yj11-ybVABA)
+### Robert's Video Collection
+* [Kha & OpenFL](https://www.youtube.com/watch?v=yJMwTOtRU8g) (Haxe Summit 2018 Talk)
+* [Code Along with Kha](https://www.youtube.com/watch?v=Yj11-ybVABA) (Haxe Summit 2018 Workshop)
+* [Kha Forever](https://www.youtube.com/watch?v=fkMMVysouDI) (Haxe Summit 2017 Talk)
+* [Kha - The Fundamental Differences](https://www.youtube.com/watch?v=my7b6EGMuyc) (Haxe London Meetup March 2017 Talk)
+* [Kha Returns](https://www.youtube.com/watch?v=e8zbyyA3M5w) (WWX 2016 Talk)
+* [Kha Workshop](https://www.youtube.com/watch?v=0Oyk4CmZ2XY) (WWX 2016 Workshop)
+* [Implementing a Raspberry Pi Target - Part 1](https://www.youtube.com/watch?v=U6pKy0IWN6c)
+* [Implementing a Raspberry Pi Target - Part 2](https://www.youtube.com/watch?v=MkCsyq5gycU)
+* [Kha](https://www.youtube.com/watch?v=vGQjlfq7BwI) (WWX 2015 Talk)
