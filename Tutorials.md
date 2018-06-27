@@ -19,6 +19,6 @@
 * [Kha - The Fundamental Differences](https://www.youtube.com/watch?v=my7b6EGMuyc) (Haxe London Meetup March 2017 Talk)
 * [Kha Returns](https://www.youtube.com/watch?v=e8zbyyA3M5w) (WWX 2016 Talk)
 * [Kha Workshop](https://www.youtube.com/watch?v=0Oyk4CmZ2XY) (WWX 2016 Workshop)
-* [Implementing a Raspberry Pi Target - Part 1](https://www.youtube.com/watch?v=U6pKy0IWN6c)
-* [Implementing a Raspberry Pi Target - Part 2](https://www.youtube.com/watch?v=MkCsyq5gycU)
+* [Implementing a Raspberry Pi Target - Part 1](https://www.youtube.com/watch?v=U6pKy0IWN6c) (Twitch Coding Stream)
+* [Implementing a Raspberry Pi Target - Part 2](https://www.youtube.com/watch?v=MkCsyq5gycU) (Twitch Coding Stream)
 * [Kha](https://www.youtube.com/watch?v=vGQjlfq7BwI) (WWX 2015 Talk)
