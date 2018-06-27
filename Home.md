@@ -17,6 +17,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[Profiling]]
       * [[Managing Your Assets]]
     * [[Breaking Changes]]
+    * [[Feature Tests]]
     * [[FAQ]]
     * **System targets**
       * [[HTML5]]
