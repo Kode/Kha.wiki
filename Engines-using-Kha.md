@@ -32,7 +32,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Plume Samples](https://github.com/RafaelOliveira/plume-samples): Plume samples
 - [n4 Spaceworld](https://github.com/0xFireball/squareworld_n4): squareworld clone made with n4
 - [n4 SuperBoats](https://github.com/0xFireball/SuperBoats): boat game made with n4
-- [bioDigit](https://github.com/melonin/bioDigit-Kala): bioDigit remade in Kha
+- [bioDigit](https://github.com/melonin/bioDigit-Kala): bioDigit remade in Kala
 - [rainyShmup](https://github.com/sourcreme/rainyShmup): Making a Simple Shmup with Pfft
 - [rainyShooter](https://github.com/sourcreme/rainyShooter): Sample game using Pfft
 - [Mokha Samples](https://github.com/dstrekelj/mokha-samples): Mokha samples
