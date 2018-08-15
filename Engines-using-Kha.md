@@ -22,6 +22,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Kvell2D](https://github.com/gmisail/Kvell2D): 2D game engine written in Haxe & Kha
 - [Core](https://github.com/twinspire/Core): Provides the very basic of application building based on Kha
 - [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
+- [Dia](https://github.com/gmisail/Dia): Lightweight game framework for Haxe
 
 ## Engine examples
 - [Gecko2D Examples](https://github.com/Nazariglez/Gecko2D/tree/master/examples): Examples for Gecko2D
