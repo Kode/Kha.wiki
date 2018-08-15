@@ -18,23 +18,33 @@ To make a dynamic resizable canvas you can use the following code before the `Sy
 
 ```haxe
 import kha.System;
-#if (kha_html5 && js)
+import kha.Window;
+#if kha_html5
 import js.html.CanvasElement;
 import js.Browser.document;
 import js.Browser.window;
 #end
 
 class Main {
-	
+
 	static function main():Void {
-		#if (kha_html5 && js)
+		setFullWindowCanvas();
+
+		System.start({title: "New Project", width: 800, height: 600}, init);
+	}
+
+	static function init(window:Window):Void {} //Your code
+
+	static function setFullWindowCanvas():Void {
+		#if kha_html5
+		//make html5 canvas resizable
 		document.documentElement.style.padding = "0";
 		document.documentElement.style.margin = "0";
 		document.body.style.padding = "0";
 		document.body.style.margin = "0";
 		var canvas = cast(document.getElementById("khanvas"), CanvasElement);
 		canvas.style.display = "block";
-		
+
 		var resize = function() {
 			canvas.width = Std.int(window.innerWidth * window.devicePixelRatio);
 			canvas.height = Std.int(window.innerHeight * window.devicePixelRatio);
@@ -44,14 +54,32 @@ class Main {
 		window.onresize = resize;
 		resize();
 		#end
-		//This window size will be valid for all other targets
-		System.init({title: "Example", width: 800, height: 600}, init);
 	}
-	
-	static function init():Void {} //Your code
+
 }
 ```
 
 In this case, `System.windowWidth()`/`System.windowHeight()` will always return the current size of the user's viewport.
 
-Please note that Kha also provides a C++ based HTML5-Native backend.
+# Custom index.html and JS libraries
+
+To override the generated `index.html`, you just need to create it in your resource directory (the default is `Assets/`). You can also add `.js` files of the required libraries. Page example:
+
+```html
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8"/>
+	<title>New Project</title>
+</head>
+<body>
+	<!-- canvas id and kha.js script are required -->
+	<canvas id="khanvas" width="800" height="600"></canvas>
+	<script src="kha.js"></script>
+	<!-- Additional libraries -->
+	<script src="pako.min.js"></script>
+</body>
+</html>
+```
+
+Kha also provides a C++ based HTML5-Native backend, if you are interested in using Kha in conjunction with the C++ code.
