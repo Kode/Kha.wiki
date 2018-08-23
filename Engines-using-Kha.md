@@ -20,8 +20,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Mokha](https://github.com/dstrekelj/mokha): 2D game development framework
 - [Khambe](https://github.com/sourcreme/khambe): Port of Flambe working in Kha
 - [Kvell2D](https://github.com/gmisail/Kvell2D): 2D game engine written in Haxe & Kha
-- [Core](https://github.com/twinspire/Core): Provides the very basic of application building based on Kha
-- [Twinspire](https://github.com/twinspire/Twinspire): Twinspire is a Kha-based game engine using Haxe.
+- [Twinspire Core](https://github.com/twinspire/Core): Provides a utility layer over Kha for easier application development.
 - [Dia](https://github.com/gmisail/Dia): Lightweight game framework for Haxe
 
 ## Engine examples
