@@ -7,6 +7,7 @@ The git urls are as follows:
 * [Ploing](https://github.com/Kha-Samples/Ploing.git)
 * [TPlayer](https://github.com/Kha-Samples/TPlayer.git)
 * [Velvet Worm](https://github.com/Kha-Samples/VelvetWorm.git)
+* [Kario mario clone](http://kodegarden.org/#f47edee824f342b2019a5b8bed43a22c0066b477)
 
 `git clone --recursive` one of the projects or if you want a fresh start, type:
 
