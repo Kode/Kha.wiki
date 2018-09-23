@@ -19,7 +19,7 @@ From within Kode Studio, open an empty directory on your file system. Press `F1`
 
 To build the project, open up the command palette and execute `Compile Kha Project`. If everything was set up correctly in the previous steps an empty black window should open up. Congratulations, you have just built your first Kha project! The result should be located in the `build` directory at the root of your project folder. Note that Kode Studio builds HTML5 projects by default because its debugger is based on the HTML5 Kha target.
 
-The version of Kha used by Kode Studio is located in `[Kode Studio]/resources/app/extensions/kha/Kha`. However, Kode Studio can be configured to use a different one. This is done by opening up Kode Studio user settings (`File > Preferences > User Settings`) and setting the `kha.khaPath` property to the path of your desired Kha library version.
+The version of Kha used by Kode Studio is located in `[Kode Studio]/resources/app/extensions/kha/Kha`. However, Kode Studio can be configured to use a different one. This is done by opening up Kode Studio user settings (`File > Preferences > User Settings > Extensions > Kha configuration`) and setting the `Kha Path` to the path of your desired Kha library version.
 
 # git
 To use Kha's git based workflow you need [git](http://git-scm.com) and [node](http://nodejs.org) (v8.9+).
