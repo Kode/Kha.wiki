@@ -45,7 +45,7 @@ kha.Assets.blobs.folder1_map_txt
 kha.Assets.blobs.folder2_map_txt
 ```
 ## Add a Custom Icon
-Add the `icon.png` file to the main asset directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors.
+Add the `icon.png` file to the root project directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors.
 
 ## Add a Source folder
 ```js
