@@ -15,8 +15,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Mobile](https://github.com/RafaelOliveira/Mobile): Library to manage mobile games in Kha
 - [n4](https://github.com/0xFireball/n4): n4 is a minimal Kha-powered 2D engine.
 - [n4e](https://github.com/0xFireball/n4e): n4 extension library
-- [pfft](https://github.com/sourcreme/pfft): Game engine learning project
-- [Cranberry](https://github.com/sourcreme/Cranberry): Haxe game framework
+- [Pongo](https://github.com/PongoEngine/Pongo): Cross Platform ECS Game Framework
 - [Mokha](https://github.com/dstrekelj/mokha): 2D game development framework
 - [Khambe](https://github.com/sourcreme/khambe): Port of Flambe working in Kha
 - [Kvell2D](https://github.com/gmisail/Kvell2D): 2D game engine written in Haxe & Kha
