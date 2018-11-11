@@ -8,4 +8,5 @@ sudo apt install libxinerama-dev
 sudo apt install mesa-common-dev
 sudo apt install libgl-dev
 sudo apt install libasound2-dev
+sudo apt install libxi-dev
 ```
