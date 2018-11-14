@@ -3,6 +3,7 @@ The Linux target creates C++ and OpenGL or Vulkan based project files for Code::
 For the C++ compilation to succeed you might need to install some additional packages. For Debian/Ubuntu based distributions this typically looks like:
 
 ```
+sudo apt install make
 sudo apt install g++
 sudo apt install libxinerama-dev
 sudo apt install mesa-common-dev
