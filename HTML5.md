@@ -8,6 +8,10 @@ And open http://localhost:8080 in browser (8080 is default khamake port). You ca
 
 Also check specific khamake options for the HTML5 target [here](https://github.com/Kode/Kha/wiki/khafile.js#set-specific-options-for-the-html5-target).
 
+# Pointer Lock and Fullscreen APIs
+
+Browsers block mouse lock/fullscreen requests if they are not called by user-generated event handlers, like `mousedown`/`mouseup`/`keydown`/`keyup` and some more. You must call this code from listeners subscribed to similar events in Kha.
+
 # Touch Events behavior
 
 `kha.input.Surface` events always return similar events for `kha.input.Mouse`, such as mobile browsers do, but without delay (every `ontouchstart` send `onmousedown`, etc). So if your application does not require complex multi-touch gestures, it will be enough to catch only `Mouse` events.
