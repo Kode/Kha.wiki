@@ -1,5 +1,5 @@
-Kha uses a javascript file called khafile.js where you configure your project. A basic khafile.js looks like this:
-```
+Kha uses a javascript file called `khafile.js` where you configure your project. A basic `khafile.js` looks like this:
+```js
 var project = new Project('ProjectName');
 
 project.addAssets('Assets/**');
@@ -18,8 +18,12 @@ project.addAssets('Assets/**');
 
 ### Advanced
 khamake will flatten your directory structure during preprocessing.
-Suppose you have some non-unique files like map.txt in folder1 and folder2.
-Using the basic version will actually give you an error during preprocessing, as khamake will try to create ```kha.Assets.blobs.map_txt``` twice. To fix that, specify some patterns to actually keep the folder structure in the generated sources.
+
+Do not create files with names that are [haxe keywords](https://haxe.org/manual/expression.html#keywords) (`default.png` is bad, `_default.png` is fine).
+
+Suppose you have some non-unique files like `map.txt` in `folder1` and `folder2`.
+
+Using the basic version will actually give you an error during preprocessing, as khamake will try to create `kha.Assets.blobs.map_txt` twice. To fix that, specify some patterns to actually keep the folder structure in the generated sources.
 
 Asset folder layout
 ```
@@ -69,7 +73,7 @@ project.localLibraryPath = 'libs';
 ```js
 await project.addProject(pathToProject);
 ```
-khamake can integrate other Kha projects, it will parse their khafiles and include all sources, shaders and assets. Be aware that addProject is asynchronous - use await to synchronize execution.
+khamake can integrate other Kha projects, it will parse their khafiles and include all sources, shaders and assets. Be aware that `addProject` is asynchronous - use await to synchronize execution.
 
 ## Add a Shader folder
 ```js
@@ -99,17 +103,24 @@ callbacks.postCppCompilation = () => { };
 project.addDefine('debug_collisions');
 ```
 
-## Set the initial window size in flash and html5
+## Set specific options for the HTML5 target
 ```js
-project.windowOptions.width = 1366;
-project.windowOptions.height = 768;
-```  
+project.targetOptions.html5.canvasId = 'my-custom-canvas-id';
+project.targetOptions.html5.scriptName = 'my-custom-script-name';
+project.targetOptions.html5.webgl = false;
+```
 
 ## Set specific options for the flash target
 ```js
 project.targetOptions.flash.swfVersion = 11.6;
 project.targetOptions.flash.framerate = 42;
 project.targetOptions.flash.stageBackground = 'ff0000';
+```
+
+## Set the initial window size in flash and html5
+```js
+project.windowOptions.width = 1366;
+project.windowOptions.height = 768;
 ```
 
 ## Set specific options for the android-native target
@@ -132,10 +143,3 @@ project.targetOptions.ios.developmentTeam = 'XXXXXXXXXX';
 ```
 
 (to find your development team ID, visit https://developer.apple.com/account/#/membership and use the alphanumeric code under **Team ID**)
-
-## Set specific options for the HTML5 target
-```js
-project.targetOptions.html5.canvasId = 'my-custom-canvas-id';
-project.targetOptions.html5.scriptName = 'my-custom-script-name';
-project.targetOptions.html5.webgl = false;
-```
