@@ -20,9 +20,9 @@ adb uninstall tech.kode.kore
 # change __PROJECT_NAME__ to your khafile project name
 adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/app-debugArm7.apk
 # if you want to write log to file:
-adb logcat *:D > logfile.txt
+adb logcat -s kore DEBUG
 ```
-With `logfile.txt` you can use [ndk-stack](https://developer.android.com/ndk/guides/ndk-stack) to get stack trace.
+With logcat output you can use [ndk-stack](https://developer.android.com/ndk/guides/ndk-stack) to get stack trace.
 
 # Signing app
 
