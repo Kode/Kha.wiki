@@ -6,7 +6,15 @@ project.addLibrary("Kha2D");
 project.addLibrary("zui");
 ```
 
-Khamake will then search for these libraries in a 'Libraries' subdirectory inside of your project and in your local haxelib installation. When a specific library exists in both places, the library in the Libraries subdirectory will be preferred.
+Khamake will then search for these libraries in a folder inside of your project and in your local haxelib installation. When a specific library exists in both places, the library in the local subdirectory will be preferred.
+
+#### Customize the local library directory
+
+By default the local folder is `Libraries`. You can use `project.localLibraryPath` to set a different one before adding your libraries.
+
+```js
+project.localLibraryPath = 'libs';
+```
 
 ### Creating Libraries
 A library has it's own Sources folder where you can place Haxe sources. When your project also contains assets, it additionally needs a khafile.js (that is then merged with the project's khafile.js). When your project also contains native code, it needs a korefile.js file.
