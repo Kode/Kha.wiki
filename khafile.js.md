@@ -18,9 +18,6 @@ project.addAssets('Assets/**');
 
 ### Advanced
 khamake will flatten your directory structure during preprocessing.
-
-Do not create files with names that are [haxe keywords](https://haxe.org/manual/expression.html#keywords) (`default.png` is bad, `_default.png` is fine).
-
 Suppose you have some non-unique files like `map.txt` in `folder1` and `folder2`.
 
 Using the basic version will actually give you an error during preprocessing, as khamake will try to create `kha.Assets.blobs.map_txt` twice. To fix that, specify some patterns to actually keep the folder structure in the generated sources.
@@ -48,6 +45,11 @@ Now access them with
 kha.Assets.blobs.folder1_map_txt
 kha.Assets.blobs.folder2_map_txt
 ```
+
+### Asset Caveat
+
+Do not create files with names that are [haxe keywords](https://haxe.org/manual/expression.html#keywords) (`default.png` is bad, `_default.png` is fine).
+
 ## Add a Custom Icon
 Add the `icon.png` file to the root project directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors.
 
