@@ -46,7 +46,7 @@ kha.Assets.blobs.folder1_map_txt
 kha.Assets.blobs.folder2_map_txt
 ```
 
-### Asset Caveat
+### Caveat
 
 Do not create files with names that are [haxe keywords](https://haxe.org/manual/expression.html#keywords) (`default.png` is bad, `_default.png` is fine).
 
