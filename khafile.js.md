@@ -86,6 +86,16 @@ project.addParameter('-dce full');
 project.addParameter('-main Main');
 ```
 
+## Add a Conditional Compilation Flag
+```js
+project.addDefine('debug_collisions');
+```
+
+## Add a Conditional Compilation Flag for Kore builds
+```js
+project.addCDefine('SOME_DEFINE=1');
+```
+
 ## Register callbacks for build events
 
 khafiles can react to specific events during the build process.
@@ -96,11 +106,6 @@ callbacks.preShaderCompilation = () => { };
 callbacks.preHaxeCompilation = () => { };
 callbacks.postHaxeCompilation = () => { };
 callbacks.postCppCompilation = () => { };
-```
-
-## Add a Conditional Compililation Flag
-```js
-project.addDefine('debug_collisions');
 ```
 
 ## Set specific options for the HTML5 target
