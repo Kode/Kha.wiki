@@ -18,7 +18,7 @@ node Kha/make android-native --compile --debug
 # or your custom app package
 adb uninstall tech.kode.kore
 # change __PROJECT_NAME__ to your khafile project name
-adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/app-debugArm7.apk
+adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/debugArm7/app-debugArm7.apk
 # if you want to write log to file:
 adb logcat -s kore DEBUG
 ```
