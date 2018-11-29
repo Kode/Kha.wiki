@@ -50,7 +50,7 @@ class Main {
 		document.documentElement.style.margin = "0";
 		document.body.style.padding = "0";
 		document.body.style.margin = "0";
-		var canvas = cast(document.getElementById("khanvas"), CanvasElement);
+		var canvas:CanvasElement = cast document.getElementById(CompilerDefines.canvas_id);
 		canvas.style.display = "block";
 
 		var resize = function() {
