@@ -27,6 +27,7 @@ To make a dynamic resizable canvas you can use the following code before the `Sy
 ```haxe
 import kha.System;
 import kha.Window;
+import kha.CompilerDefines;
 #if kha_html5
 import js.html.CanvasElement;
 import js.Browser.document;
