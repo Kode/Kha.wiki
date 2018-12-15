@@ -24,6 +24,18 @@ adb logcat -s kore DEBUG
 ```
 With logcat output you can use [ndk-stack](https://developer.android.com/ndk/guides/ndk-stack) to get stack trace.
 
+# Conditional Compilation
+
+When making android-native builds, note that [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) differs from regular android builds.
+
+```
+#if android
+    // This code will be discarded by android-native builds
+#elseif kha_android
+    // This code will only be run by android-native builds
+#end
+```
+
 # Signing app
 
 In `--debug` mode, you do not need a signature for your device. But in order to build the release version, you need to sign apk.
