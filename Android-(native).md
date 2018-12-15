@@ -26,13 +26,13 @@ With logcat output you can use [ndk-stack](https://developer.android.com/ndk/gui
 
 # Conditional Compilation
 
-Be aware that [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) differs from regular android builds.
+Be aware that [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) requires a special `kha_android` keyword.
 
 ```
 #if android
     // This code will be discarded by android-native builds
 #elseif kha_android
-    // This code will only be run by android-native builds
+    // This code will be run by android-native builds
 #end
 ```
 
