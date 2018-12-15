@@ -26,7 +26,7 @@ With logcat output you can use [ndk-stack](https://developer.android.com/ndk/gui
 
 # Conditional Compilation
 
-When making android-native builds, note that [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) differs from regular android builds.
+Be aware that [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) differs from regular android builds.
 
 ```
 #if android
