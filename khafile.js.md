@@ -133,6 +133,8 @@ project.windowOptions.height = 768;
 ## Set specific options for the android-native target
 ```js
 project.targetOptions.android_native.package = 'com.example.app';
+project.targetOptions.android_native.versionCode = 1;
+project.targetOptions.android_native.versionName = '1.0';
 project.targetOptions.android_native.screenOrientation = 'portrait';
 ```
 
