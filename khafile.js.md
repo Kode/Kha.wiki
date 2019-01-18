@@ -149,6 +149,7 @@ project.targetOptions.android.screenOrientation = 'portrait';
 project.targetOptions.ios.bundle = 'com.example.$(PRODUCT_NAME:rfc1034identifier)';
 project.targetOptions.ios.organizationName = 'Your Awesome Organization';
 project.targetOptions.ios.developmentTeam = 'XXXXXXXXXX';
+project.targetOptions.ios.version = '1.0';
 ```
 
 (to find your development team ID, visit https://developer.apple.com/account/#/membership and use the alphanumeric code under **Team ID**)
