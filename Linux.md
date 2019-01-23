@@ -12,3 +12,12 @@ sudo apt install mesa-common-dev
 sudo apt install libgl-dev
 sudo apt install libvulkan-dev
 ```
+
+For Fedora and similar based systems:
+```
+sudo dnf install gcc-c++
+sudo dnf install libXinerama-devel
+sudo dnf install mesa-libGL-devel
+sudo dnf install alsa-lib-devel
+sudo dnf install install libstdc++-static
+```
