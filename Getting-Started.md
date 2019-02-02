@@ -77,18 +77,23 @@ node /<kha-path>/make $@
 
 ***Updating Kha***
 
-If you want to update the Kha submodules in your repository you can do it with just this command!
+If you want to update the Kha submodule in your repository follow this procedure:
 
 <pre>
-git submodule foreach --recursive git pull origin master
-</pre>
-
-If you are using Kha from a separate place, use the above command in your Kha directory, and after this use this command to update Kha itself:
-
-<pre>
+cd Kha
 git pull origin master
+git submodule update --init --recursive
 </pre>
-otherwise only the submodules of Kha would be updated. 
+
+You can alternatively use a shortcut to update each submodule to the latest commit on its respective branch:
+
+<pre>
+git submodule update --init --recursive --remote
+</pre>
+
+Note that due to the --remote parameter this is slightly different to the previous procedure - you will get the very latest version of every submodule within Kha itself instead of the versions Kha is pointing to. This can in rare cases break Kha when you get a module which was recently updated but not yet tested within Kha but most of the time Kha points to the latest revisions of all of its submodules anyway.
+
+As a general safety measure please consider running `git status` in your Kha directory to see what's going on. This will also show when Kha's submodules are at different revisions than the ones Kha points to.
 
 # Quick Setup
 These are steps on using Kha from one directory & then pointing to it within Kode Studio. So we can use the most up to date version of Kha
