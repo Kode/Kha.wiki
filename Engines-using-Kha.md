@@ -7,7 +7,6 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Komponent2D](https://github.com/Marc010/Komponent2D): A component based game engine with Kha.
 - [Kha2D](https://github.com/KTXSoftware/Kha2D): A simple 2D engine built using Kha.
 - [Trilateral](https://github.com/nanjizal/Trilateral): Drawing lines & shapes with triangles
-- [Kala](https://github.com/hazagames/Kala): A 2D game engine powered by Kha.
 - [Wyngine](https://github.com/laxa88/wyngine): Barebones 2D game engine for Kha.
 - [Sdg](https://github.com/RafaelOliveira/Sdg): 2D Engine for Kha.
 - [Micro](https://github.com/RafaelOliveira/Micro): Small 2d engine inspired by Pico-8
