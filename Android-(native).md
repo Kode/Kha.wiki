@@ -14,14 +14,15 @@ NDK should be inside `sdk/ndk-bundle` folder.
 
 Now you can use `adb` and other android tools. Connect your mobile device or emulator and run:
 ```bash
-node Kha/make android-native --compile --debug
+node Kha/make android-native --compile --debug --arch arm7
 # or your custom app package
 adb uninstall tech.kode.kore
 # change __PROJECT_NAME__ to your khafile project name
-adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/debugArm7/app-debugArm7.apk
-# if you want to write log to file:
+adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/debug/app-debug.apk
+# if you want to see log in console:
 adb logcat -s kore DEBUG
 ```
+`arch` argument will build your app only for one architecture. Check possible arch options in `--help`.
 With logcat output you can use [ndk-stack](https://developer.android.com/ndk/guides/ndk-stack) to get stack trace.
 
 # Conditional Compilation
