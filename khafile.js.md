@@ -112,6 +112,7 @@ callbacks.postCppCompilation = () => { };
 
 ## Set specific options for the HTML5 target
 ```js
+project.targetOptions.html5.disableContextMenu = true;
 project.targetOptions.html5.canvasId = 'my-custom-canvas-id';
 project.targetOptions.html5.scriptName = 'my-custom-script-name';
 project.targetOptions.html5.webgl = false;
