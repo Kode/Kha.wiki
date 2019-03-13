@@ -15,6 +15,7 @@
       * [[System Defines]]
       * [[Profiling]]
       * [[Managing Your Assets]]
+      * [[Embedding Assets Within Built Application]]
     * [[Breaking Changes]]
     * [[FAQ]]
     * __System targets__
