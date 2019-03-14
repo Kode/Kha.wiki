@@ -25,7 +25,6 @@ So if Kha is still too low level for you, or you are used to another engine chec
 - [Sdg Samples](https://github.com/RafaelOliveira/sdg-samples): Sdg samples
 - [Micro Samples](https://github.com/RafaelOliveira/Micro-Samples): Samples for the Micro engine
 - [Plume Samples](https://github.com/RafaelOliveira/plume-samples): Plume samples
-- [bioDigit](https://github.com/melonin/bioDigit-Kala): bioDigit remade in Kala
 - [Mokha Samples](https://github.com/dstrekelj/mokha-samples): Mokha samples
 
 ## Archived engines
