@@ -147,6 +147,7 @@ project.targetOptions.android_native.permissions = ['android.permission.VIBRATE'
 ```js
 project.targetOptions.android.package = 'com.example.app';
 project.targetOptions.android.screenOrientation = 'portrait';
+project.targetOptions.android.permissions = ['android.permission.INTERNET'];
 ```
 
 ## Set specific options for the iOS target
