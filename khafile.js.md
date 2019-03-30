@@ -51,7 +51,10 @@ kha.Assets.blobs.folder2_map_txt
 Do not create files with names that are [haxe keywords](https://haxe.org/manual/expression.html#keywords) (`default.png` is bad, `_default.png` is fine).
 
 ## Add a Custom Icon
-Add the `icon.png` file to the root project directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors.
+Add the `icon.png` file to the root project directory to use it as a new icon. The desired resolution is 512x512 or 1024x1024 for high-dpi monitors. You can also set custom path:
+```js
+project.icon = 'path/icon.png';
+```
 
 ## Add a Source folder
 ```js
