@@ -1,13 +1,13 @@
 Feel welcome to showcase your Kha powered games!
 
-[![Game](http://luboslenco.com/spiralride/images/header.png)](http://luboslenco.com/spiralride/)
+[![Spiral Ride](http://luboslenco.com/spiralride/images/header.png)](http://luboslenco.com/spiralride/)
 
-[![Game](http://ludumdare.com/compo/wp-content/compo2//479518/23619-shot0-1440368067.png-eq-900-500.jpg)](http://luboslenco.com/ld/33_dungeons_deep/)
+[![Dungeons Deep](http://ludumdare.com/compo/wp-content/compo2//479518/23619-shot0-1440368067.png-eq-900-500.jpg)](http://luboslenco.com/ld/33_dungeons_deep/)
 
-[![Game](http://luboslenco.com/castlesiege/images/header.png)](http://luboslenco.com/castlesiege/)
+[![Castle Siege](http://luboslenco.com/castlesiege/images/header.png)](http://luboslenco.com/castlesiege/)
 
+[![Kitten Crusher](https://lewislepton.com/assets/images/game/kittencrusher/kc00.png)](https://lewislepton.com/game/kittencrusher/)
 
-[![Game](https://lewislepton.com/assets/images/games/kittencrusher.png)](https://lewislepton.com/gamejam/kittencrusher/)
-  
+[![OTO](https://lewislepton.com/assets/images/game/oto/oto0.png)](https://lewislepton.com/game/oto/)
   
 [A list with others games made with Kha](https://github.com/RafaelOliveira/GamesMadeWithKha)
