@@ -8,6 +8,6 @@ Feel welcome to showcase your Kha powered games!
 
 [![Kitten Crusher](https://lewislepton.com/assets/images/game/kittencrusher/kc00.png)](https://lewislepton.com/game/kittencrusher/)
 
-[![OTO](https://lewislepton.com/assets/images/game/oto/oto0.png)](https://lewislepton.com/game/oto/)
+[![OTO](https://lewislepton.com/assets/images/game/oto/gallery/oto00.png)](https://lewislepton.com/game/oto/)
   
 [A list with others games made with Kha](https://github.com/RafaelOliveira/GamesMadeWithKha)
