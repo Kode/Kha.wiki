@@ -2,6 +2,7 @@ In addition to making games Kha has been used as well for a few game engines.
 So if Kha is still too low level for you, or you are used to another engine check our list and you may find one that fits your needs. [Sorted by last update](https://try.haxe.org/#58445).
 
 - [Armory](https://github.com/armory3d/armory): 3D game engine that integrates into Blender.
+- [Raccoon](https://github.com/lewislepton/raccoon): 2D based tutorial engine, coded in the [Kha Tutorial Series](https://lewislepton.com/learn/khatutorialseries/)
 - [Clay](https://github.com/clay2d/clay): 2D game framework
 - [Trilateral](https://github.com/nanjizal/Trilateral): Drawing lines & shapes with triangles
 - [Pongo](https://github.com/PongoEngine/Pongo): Cross Platform ECS Game Framework
