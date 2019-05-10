@@ -9,7 +9,6 @@ The same analogy works for image files.
 khamake expects the assets to be in this formats:
 * Images: png, jpg, hdr
 * Sounds: wav (sample rate: 44100Hz 16 bit)
-* * But you can use flac/ogg/mp3 with custom encoder/decoder format arg, like `--ogg "ffmpeg -nostdin -i {in} {out}"` to convert any your format to ogg with ffmpeg. In this case you also need to set `quality: 0.5` (any value less than `1.0`) in khafile `project.addAssets` for sound assets.
 * Videos: mp4
 
 Any other format will not be changed and will be available in your code through Assets.blobs as Blob.
