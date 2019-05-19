@@ -141,6 +141,7 @@ project.targetOptions.android_native.versionCode = 1;
 project.targetOptions.android_native.versionName = '1.0';
 project.targetOptions.android_native.screenOrientation = 'portrait';
 project.targetOptions.android_native.permissions = ['android.permission.VIBRATE'];
+project.targetOptions.android_native.installLocation = "internalOnly";
 ```
 
 ## Set specific options for the android (Java) target
@@ -148,6 +149,7 @@ project.targetOptions.android_native.permissions = ['android.permission.VIBRATE'
 project.targetOptions.android.package = 'com.example.app';
 project.targetOptions.android.screenOrientation = 'portrait';
 project.targetOptions.android.permissions = ['android.permission.INTERNET'];
+project.targetOptions.android.installLocation = "auto";
 ```
 
 ## Set specific options for the iOS target
