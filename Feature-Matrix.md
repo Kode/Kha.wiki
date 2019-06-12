@@ -23,4 +23,4 @@
 
 * \* - native target, e.g. Android native
 * \** - HTML5 Worker
-* \** - The Node.js target works in headless mode for server operation - all APIs are supported but they do nothing
+* \*** - The Node.js target works in headless mode for server operation - all APIs are supported but they do nothing
