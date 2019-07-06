@@ -6,4 +6,4 @@ This enables hardware anti-aliasing and tries to find a supported sample count w
 
 ### Fullscreen
 
-The System.init(options, callback) function takes http://api.kha.tech/kha/OldSystemOptions.html as the "options" arg. The option windowMode:Null<WindowMode> does the trick. Also, it's worth to enable vsync.
+The System.init(options, callback) function takes http://api.kha.tech/kha/OldSystemOptions.html as the "options" arg. Unfortunally, that way seems to be deprecated. But the function requestFullscreen looks promising.
