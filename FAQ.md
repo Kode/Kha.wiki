@@ -6,4 +6,4 @@ This enables hardware anti-aliasing and tries to find a supported sample count w
 
 ### Fullscreen
 
-TODO
+System.init takes http://api.kha.tech/kha/OldSystemOptions.html as options. Option windowMode:Null<WindowMode> does the trick. Also worth to enable vsync.
