@@ -6,4 +6,4 @@ This enables hardware anti-aliasing and tries to find a supported sample count w
 
 ### Fullscreen
 
-The System.init(options, callback) function takes http://api.kha.tech/kha/OldSystemOptions.html as the "options" arg. The option windowMode:Null<WindowMode> does the trick. Also, it's worth to enable vsync. Unfortunally, that way seems to be deprecated. But the function requestFullscreen looks promising. But it does not work on HTML5 target.
+The System.init(options, callback) function takes http://api.kha.tech/kha/OldSystemOptions.html as the "options" arg. The option windowMode:Null<WindowMode> does the trick. Also, it's worth to enable vsync. Unfortunally, that way seems to be deprecated. But the function requestFullscreen looks promising. But it does not work on HTML5 target. And it turns out I'm using the outdated version of Kode Studio.
