@@ -136,12 +136,18 @@ project.windowOptions.height = 768;
 
 ## Set specific options for the android-native target
 ```js
-project.targetOptions.android_native.package = 'com.example.app';
-project.targetOptions.android_native.versionCode = 1;
-project.targetOptions.android_native.versionName = '1.0';
-project.targetOptions.android_native.screenOrientation = 'portrait';
-project.targetOptions.android_native.permissions = ['android.permission.VIBRATE'];
-project.targetOptions.android_native.installLocation = "internalOnly";
+const android = project.targetOptions.android_native;
+android.package = 'com.example.app';
+android.versionCode = 1;
+android.versionName = '1.0';
+android.screenOrientation = 'portrait';
+android.permissions = ['android.permission.VIBRATE'];
+android.installLocation = "internalOnly";
+android.globalBuildGradlePath = 'data/android/build.gradle';
+android.buildGradlePath = 'data/android/app/build.gradle';
+android.proguardRulesPath = 'data/android/app/proguard-rules.pro';
+// for files in Android Studio project-level dir
+android.customFilesPath = 'data/android/files';
 ```
 
 ## Set specific options for the android (Java) target
