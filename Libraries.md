@@ -25,7 +25,8 @@ A minimal example library that will bring up a sharing dialog on iOS/Android is 
 Some of these are ported from existing Haxe solutions(see repositories), some are made from scratch. A single library always aims to provide support for as much targets as possible while keeping the interface similar.
 - [wyn-kha-lib (many libraries like Admob, Facebook, and GA)](https://github.com/laxa88/wyn-kha-lib)
 - [Game Center](https://github.com/luboslenco/gamecenter_kha)
-- [In App Purchases](https://github.com/luboslenco/iap_kha)
+- [In App Purchases (Android)](https://github.com/RblSb/KhaIap)
+- [In App Purchases (iOS)](https://github.com/luboslenco/iap_kha)
 - [Sharing](https://github.com/luboslenco/share_kha)
 - [Chartboost Ads](https://github.com/luboslenco/chartboost_kha)
 
