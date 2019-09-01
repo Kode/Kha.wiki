@@ -1,8 +1,9 @@
-You can use Hashlink (HLC) backend as hxcpp alternative for native targets in `Kha/make`:
+You can choose HashLink instead of hxcpp for Kinc-based targets when running `Kha/make`:
 * `windows-hl`
 * `linux-hl`
 * `osx-hl`
 * `android-hl`
 * `ios-hl`
 
-Hashlink can generate more readable code with 2x - 3x faster compilation times (without compilation cache), but also can be little slower in some parts (like GC) and less stable as backend.
+This only supports hlc, the HashLink VM is not supported and there are no plans to do so. In general HashLink compiles
+much faster but runs slower than hxcpp (most notably HashLink's garbage collector is slower and HashLink does not support Kha's SIMD optimizations). The favored backend in Kha is still hxcpp, it's better tested and more optimized.
