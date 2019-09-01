@@ -28,6 +28,7 @@
       * [[Android]]
       * [[Android (native)]]
       * [[iOS]]
+      * [[Hashlink]]
       * [[Raspberry Pi]]
       * [[Tizen]]
       * [[Flash]]
