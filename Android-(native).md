@@ -2,8 +2,6 @@
 
 * Download latest [Android Studio](https://developer.android.com/studio).
 * Install it (Android SDK and latest SDK Platform / Build Tools will be installed automatically). You can skip emulator virtual device download in custom mode installation if you only want to test on real device.
-* After installation finished, hide Android Studio window and build your project with `node Kha/make android-native --arch arm7`. `--arch` flag is required to build only to one architecture you want (Android Studio will build your app to 5 architectures if will not find your device/emulator architecture before building, so build process will be 5 times slower).
-* Now show Android Studio back, click `Open project` and open `MyProject/build/android-native-build/ProjectName/` folder in it. Android Studio will start downloading Gradle. Wait for completion.
 * Because Kha generates Android Studio projects with specific android sdk version (older than latest), you can see error like `ERROR: Failed to install the following Android SDK packages` in bottom-right side of window:
 ![[screenshot]](https://i.imgur.com/DbJg3a7.png)
 In this case just click to link `Install missing SDK package(s)` and accept licenses to install previous SDK version. You can safely uninstall them in Android Studio after Kha will update SDK version number in project generator. Same for Gradle and other stuff versions.
