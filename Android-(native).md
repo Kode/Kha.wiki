@@ -7,7 +7,7 @@
 * Because Kha generates Android Studio projects with specific android sdk version (older than latest), you can see error like `ERROR: Failed to install the following Android SDK packages` in bottom-right side of window:
 ![[screenshot]](https://i.imgur.com/DbJg3a7.png)
 In this case just click to link `Install missing SDK package(s)` and accept licenses to install previous SDK version. You can safely uninstall them in Android Studio after Kha will update SDK version number in project generator. Same for Gradle and other stuff versions.
-* Now starts project configuration. It lasts about 5 minutes, because Android Studio start downloading NDK bundle (\~3 GB) to SDK folder.
+* Now starts project configuration. It lasts about 5 minutes, because Android Studio start downloading NDK bundle (\~3 GB) to SDK folder. If you see error about NDK, open `Preferences > Appearance & Behavior > System Settings > Android SDK`, `SDK Tools` tab and install `NDK` or `NDK (Side by side)`.
 * After configuration complete, open `Build Variants` tab (bottom-left screen side) and select variant you need. Almost every android device supports `armeabi-v7a` (arm7), newest androids also support `arm64-v8a` (arm8), so common choice is debug/release `armeabi-v7a`.
 * Now you should see active buttons for `Run/Build/Profile/etc` on IDE toolbar. You can press `Run` and start building for emulator, or connect real device with USB, allow debug window on your Android device, and build for it.
 
