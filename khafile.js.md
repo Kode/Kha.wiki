@@ -140,8 +140,10 @@ const android = project.targetOptions.android_native;
 android.package = 'com.example.app';
 android.versionCode = 1;
 android.versionName = '1.0';
+// https://developer.android.com/guide/topics/manifest/activity-element.html#screen
 android.screenOrientation = 'portrait';
 android.permissions = ['android.permission.VIBRATE'];
+// https://developer.android.com/guide/topics/manifest/manifest-element#install
 android.installLocation = "internalOnly";
 android.globalBuildGradlePath = 'data/android/build.gradle';
 android.buildGradlePath = 'data/android/app/build.gradle';
@@ -153,8 +155,10 @@ android.customFilesPath = 'data/android/files';
 ## Set specific options for the android (Java) target
 ```js
 project.targetOptions.android.package = 'com.example.app';
+// https://developer.android.com/guide/topics/manifest/activity-element.html#screen
 project.targetOptions.android.screenOrientation = 'portrait';
 project.targetOptions.android.permissions = ['android.permission.INTERNET'];
+// https://developer.android.com/guide/topics/manifest/manifest-element#install
 project.targetOptions.android.installLocation = "auto";
 ```
 
