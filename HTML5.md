@@ -2,7 +2,7 @@ The HTML5 target creates JavaScript based project files for IntelliJ IDEA and Ha
 For a simple project build enough to execute `node Kha/make html5`.
 
 But some browsers do not allow you to open a project outside the server, so you can create a local server using khamake:
-`node Kha/make html5 --server`.
+`node Kha/make --server`.
 
 And open http://localhost:8080 in browser (8080 is default khamake port). You can set custom port with `--port 1234`.
 
