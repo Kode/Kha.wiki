@@ -27,8 +27,8 @@ To make a dynamic resizable canvas you can use the following code before the `Sy
 ```haxe
 import kha.System;
 import kha.Window;
-import kha.CompilerDefines;
 #if kha_html5
+import kha.Macros;
 import js.html.CanvasElement;
 import js.Browser.document;
 import js.Browser.window;
@@ -51,7 +51,7 @@ class Main {
 		document.documentElement.style.margin = "0";
 		document.body.style.padding = "0";
 		document.body.style.margin = "0";
-		var canvas:CanvasElement = cast document.getElementById(CompilerDefines.canvas_id);
+		var canvas:CanvasElement = cast document.getElementById(Macros.canvasId());
 		canvas.style.display = "block";
 
 		var resize = function() {
