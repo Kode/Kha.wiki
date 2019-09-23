@@ -32,10 +32,8 @@ export PATH=$ANDROID_HOME/tools:$PATH
 Now you can use `adb` and other android tools. Connect your mobile device or emulator and run:
 ```bash
 node Kha/make android-native --compile --debug --arch arm7
-# or your custom app package
-adb uninstall tech.kode.kore
 # change __PROJECT_NAME__ to your khafile project name
-adb install build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/debug/app-debug.apk
+adb install -r -d build/android-native-build/__PROJECT_NAME__/app/build/outputs/apk/debug/app-debug.apk
 # if you want to see application log in console:
 adb logcat -s kinc kore DEBUG AndroidRuntime
 ```
@@ -81,7 +79,7 @@ To execute `android-native`-specific code you can use [conditional compilation](
 // For other platforms
 #end
 // Beware, this is separated flag for android java backend:
-if kha_android
+#if kha_android
 // This code will be discarded by android-native builds
 #end
 ```
