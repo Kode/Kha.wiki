@@ -145,6 +145,10 @@ android.screenOrientation = 'portrait';
 android.permissions = ['android.permission.VIBRATE'];
 // https://developer.android.com/guide/topics/manifest/manifest-element#install
 android.installLocation = "internalOnly";
+// https://developer.android.com/guide/topics/manifest/meta-data-element
+android.metadata = [];
+// same as <meta-data android:name="disableStickyImmersiveMode" android:value="true"/>
+android.disableStickyImmersiveMode = true;
 android.globalBuildGradlePath = 'data/android/build.gradle';
 android.buildGradlePath = 'data/android/app/build.gradle';
 android.proguardRulesPath = 'data/android/app/proguard-rules.pro';
