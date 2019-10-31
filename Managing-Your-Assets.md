@@ -10,6 +10,7 @@ khamake expects the assets to be in this formats:
 * Images: png, jpg, hdr
 * Sounds: wav (sample rate: 44100Hz 16 bit)
 * Videos: mp4
+* Fonts: ttf
 
 Any other format will not be changed and will be available in your code through Assets.blobs as Blob.
 
