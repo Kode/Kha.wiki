@@ -1,6 +1,6 @@
 Feel welcome to showcase your Kha powered games!
 
-[![Floyds Puzzle](https://github.com/mio-edition/floyds-puzzle/blob/gh-pages/images/promo-beach.jpg)](https://play.google.com/store/apps/details?id=de.mioedition.floydspuzzle)
+[![Floyds Puzzle](https://github.com/mio-edition/floyds-puzzle/blob/master/support/google-play/feature.png)](https://github.com/mio-edition/floyds-puzzle)
 
 [![Utilizer Deluxe](https://i.imgur.com/hLTvpvi.png)](http://anegmetex.com/games/utilizer-deluxe/)
 
