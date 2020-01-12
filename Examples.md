@@ -15,7 +15,7 @@ The git urls are as follows:
 
 A complete clone can take a while, because it contains the complete source history of all used libraries. You can omit the history by adding the `--depth=1` parameter.
 
-Navigate to the directory and execute `node Kha/make flash`. This will create a FlashDevelop project file in a build subdirectory. You can load and build this project directly. Development is usually done in Flash due to the excellent debugging support in FlashDevelop. When everything is done, call khamake again with a different parameter to build your project for a different system.
+Navigate to the directory and execute `node Kha/make html5`. This will create project files for different IDEs in a build subdirectory. Then call `node Kha/make --server` and navigate to localhost in your browser to see your application running. Development is usually done in HTML5 due to the fast build times which can be achieved that way. When everything is done, call khamake again with a different parameter to build your project for a different system.
 
 To build from the command line, you can run `node Kha/make --compile` (compiles only) or `node Kha/make --run` to build and run.
 
