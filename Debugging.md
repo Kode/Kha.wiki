@@ -70,3 +70,6 @@ Since we are using `"preLaunchTask": "Kha: Build for HTML5"` as our preLaunchTas
 When you are ready to debug your app you can press F5(make sure you selected the right run task in the debug view). Chrome will open. 
 
 If your server wasn't started prior, go to the `Terminal->Run Task` option in vscode and choose the Start Server task's. If the browser doesn't automatically reload just reload the local host page and you should be fine. The server will close itself when you quit vscode or you manually exit it by pressing `Ctrl-c` in it's terminal view in vscode.
+
+### Debugging with Krom - Attach:
+Coming soon....
