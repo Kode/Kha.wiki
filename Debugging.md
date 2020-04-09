@@ -4,7 +4,7 @@ When creating a new project if you use the `Kha: Init Project` in vscode or kode
 - HTML5
 - Krom
 
-When using the default debugging created by the command, the HTML5 target will use vscode-electron-debug.This entails that the debugging is done with electron. 
+When using the default debugging created by the command, the HTML5 target will use vscode-electron-debug. This entails that the debugging is done with electron. 
 
 For Krom, it will use the version of Krom defined by the Krom setting in Kode Studio or vscode. It defaults to a built-in version.
 
