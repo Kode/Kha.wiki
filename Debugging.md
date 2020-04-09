@@ -13,10 +13,10 @@ Kha directly supports numerous C/C++ IDEs (Visual Studio, Xcode, Clion, Code::Bl
 
 ## Custom setups:
 As of the time of writing this, the most supported default debugging scheme is using HTML5. But you can debug on other targets more easily when configuring things by yourself.
-These are the ways people from the community have been able to setup debug setup's for different target's. If ever you found a better way to do it we invite you to share for others.
+These are the ways people from the community have been able to setup debug setup's for different targets. If ever you found a better way to do it we invite you to share for others.
 
 #### A note on your launch configs:
-Since khamake auto generates launch tasks, the way it does it is by parsing the launch.json file and overwrites these launch config's. For custom setup's this means you can't name your launch task with the name `Kha:` at the start of it's name field because it will be removed from your launch.json file by khamake. 
+Since khamake auto generates launch tasks, the way it does it is by parsing the launch.json file and overwrites these launch config's. For custom setups this means you can't name your launch task with the name `Kha:` at the start of it's name field because it will be removed from your launch.json file by khamake. 
 
 ### Debugging with Chrome:
 If your end target is browsers and you would like to see how your game runs in the browser these steps can help you to setup this debug environment in vscode.
