@@ -6,9 +6,12 @@ When creating a new project if you use the `Kha: Init Project` in vscode or kode
 
 When using the default debugging created by the command, the HTML5 target will use vscode-electron-debug.This entails that the debugging is done with electron. 
 
-For Krom, it will use the Krom supplied by the kha extension pack.
+For Krom, it will use the version of Krom defined by the Krom setting in Kode Studio or vscode. It defaults to a built-in version.
 
-As of the time of writing this, the most supported default debugging scheme is using HTML5. But you can debug on other targets more easily when configuring things by yourself. 
+### Debugging with native targets:
+Kha directly supports numerous C/C++ IDEs (Visual Studio, Xcode, Clion, Code::Blocks,...) depending on the target system. A project file is created in the build/{target} subdirectory which can be opened and used for debugging directly.
+
+As of the time of writing this, the most supported default debugging scheme is using HTML5. But you can debug on other targets more easily when configuring things by yourself.
 
 ## Custom setups:
 These are the ways people from the community have been able to setup debug setup's for different target's. If ever you found a better way to do it we invite you to share for others.
@@ -113,6 +116,3 @@ launch.json config:
             "port": 0
         },
 ```
-
-### Debugging with native targets:
-Kha directly supports numerous C/C++ IDEs (Visual Studio, Xcode, Clion, Code::Blocks,...) depending on the target system. A project file is created in the build/{target} subdirectory which can be opened and used for debugging directly.
