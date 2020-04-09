@@ -10,10 +10,10 @@ For Krom, it will use the Krom supplied by the kha extension pack.
 
 As of the time of writing this, the most supported default debugging scheme is using HTML5. But you can debug on other targets more easily when configuring things by yourself. 
 
-## Custom setup's:
+## Custom setups:
 These are the ways people from the community have been able to setup debug setup's for different target's. If ever you found a better way to do it we invite you to share for others.
 
-#### A note on your launch config's:
+#### A note on your launch configs:
 Since khamake auto generates launch tasks, the way it does it is by parsing the launch.json file and overwrites these launch config's. For custom setup's this means you can't name your launch task with the name `Kha:` at the start of it's name field because it will be removed from your launch.json file by khamake. 
 
 ### Debugging with Chrome:
