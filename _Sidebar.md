@@ -13,6 +13,7 @@
       * [[khafile.js]]
       * [[Third Party Libraries|Libraries]]
       * [[System Defines]]
+      * [[Debugging]]
       * [[Profiling]]
       * [[Managing Your Assets]]
     * [[Breaking Changes]]
