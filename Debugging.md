@@ -1,4 +1,4 @@
-# Debugging:
+## Supported defaults:
 
 When creating a new project if you use the `Kha: Init Project` in vscode or kodestudio, a launch.json will be created to enable debugging on two targets:
 - HTML5
