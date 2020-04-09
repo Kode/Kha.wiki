@@ -73,3 +73,41 @@ If your server wasn't started prior, go to the `Terminal->Run Task` option in vs
 
 ### Debugging with Krom - Attach:
 Coming soon....
+tasks.json:
+```
+{
+    // See https://go.microsoft.com/fwlink/?LinkId=733558 
+    // for the documentation about the tasks.json format
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Krom Build&Launch",
+            "type": "shell",
+            "command": "/home/jsnadeau/Kromx/Deployment/Krom",
+            "args": ["${workspaceRoot}/build/krom/","${workspaceRoot}/build/krom-resources/","--debug","--watch"],
+            "dependsOrder": "sequence",
+            "dependsOn":[
+                "Kha: Build for Krom",
+                "setpath"
+            ]
+
+        },
+        {
+            "label": "setpath",
+            "type": "shell",
+            "command": "cd",
+            "args": ["${workspaceRoot}/build/"],
+        }
+    ]
+}
+```
+launch.json config: 
+```
+      {
+            "type": "krom",
+            "request": "attach",
+            "name": "Krom - Attach",
+            "preLaunchTask": "Krom Build&Launch",
+            "port": 0
+        },
+```
