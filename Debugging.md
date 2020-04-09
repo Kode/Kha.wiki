@@ -113,3 +113,7 @@ launch.json config:
             "port": 0
         },
 ```
+
+### Debugging with hxcpp:
+Explanations coming soon...
+[sample](https://github.com/Kode/Kha/issues/607#issuecomment-366913769)
