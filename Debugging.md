@@ -114,6 +114,6 @@ launch.json config:
         },
 ```
 
-### Debugging with hxcpp:
+### Debugging with hxcpp in vscode:
 Explanations coming soon...
 [sample](https://github.com/Kode/Kha/issues/607#issuecomment-366913769)
