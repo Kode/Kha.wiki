@@ -114,6 +114,5 @@ launch.json config:
         },
 ```
 
-### Debugging with hxcpp in vscode:
-Explanations coming soon...
-[sample](https://github.com/Kode/Kha/issues/607#issuecomment-366913769)
+### Debugging with native targets:
+Kha directly supports numerous C/C++ IDEs (Visual Studio, Xcode, Clion, Code::Blocks,...) depending on the target system. A project file is created in the build/{target} subdirectory which can be opened and used for debugging directly.
