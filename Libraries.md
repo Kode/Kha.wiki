@@ -17,7 +17,7 @@ project.localLibraryPath = 'libs';
 ```
 
 ### Creating Libraries
-A library has it's own Sources folder where you can place Haxe sources. When your project also contains assets, it additionally needs a khafile.js (that is then merged with the project's khafile.js). When your project also contains native code, it needs a korefile.js file.
+A library has it's own Sources folder where you can place Haxe sources. When your project also contains assets, it additionally needs a khafile.js (that is then merged with the project's khafile.js). When your project also contains native code, it needs a kincfile.js file.
 
 A minimal example library that will bring up a sharing dialog on iOS/Android is available [here](https://github.com/luboslenco/share_kha).
 
