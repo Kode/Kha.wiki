@@ -83,7 +83,7 @@ To override the generated `index.html`, you just need to create it in your resou
 </head>
 <body>
 	<!-- canvas id and kha.js script are required -->
-	<canvas id="khanvas" width="800" height="600"></canvas>
+	<canvas id="khanvas" width="800" height="600" tabindex="-1"></canvas>
 	<script src="kha.js"></script>
 	<!-- Additional libraries -->
 	<script src="pako.min.js"></script>
