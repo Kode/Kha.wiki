@@ -4,7 +4,7 @@ Feel welcome to showcase your Kha powered games!
 
 [![Utilizer Deluxe](https://i.imgur.com/hLTvpvi.png)](http://anegmetex.com/games/utilizer-deluxe/)
 
-[![Tankzors Lux](https://i.imgur.com/hlmfcDW.png)](https://play.google.com/store/apps/details?id=org.tankzors)
+[![Tankzors Lux](https://i.imgur.com/hlmfcDW.png)](https://github.com/Tankzors/Builds)
 
 [![Spiral Ride](http://luboslenco.com/spiralride/images/header.png)](http://luboslenco.com/spiralride/)
 
