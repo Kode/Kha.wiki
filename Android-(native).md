@@ -73,7 +73,7 @@ In addition, it is recommended to have one certificate for all your applications
 
 To execute `android-native`-specific code you can use [conditional compilation](https://haxe.org/manual/lf-condition-compilation.html) flag:
 ```haxe
-#if android_native
+#if kha_android_native
 // This code will be run by android-native builds
 #else
 // For other platforms
@@ -83,3 +83,5 @@ To execute `android-native`-specific code you can use [conditional compilation](
 // This code will be discarded by android-native builds
 #end
 ```
+
+See also [System Defines](https://github.com/Kode/Kha/wiki/System-defines).
