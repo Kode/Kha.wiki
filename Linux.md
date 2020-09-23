@@ -22,5 +22,4 @@ sudo dnf install libXinerama-devel
 sudo dnf install mesa-libGL-devel
 sudo dnf install alsa-lib-devel
 sudo dnf install libstdc++-static
-sudo dnf install gtk3-devel
 ```
