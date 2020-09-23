@@ -48,8 +48,6 @@
   * [[WebGL]]
   * [[Canvas]]
   * [[Stage3D]]
-* [[A Simple Kha Game]]
-  * [[Extending the Simple Game]]
 * [[Documentation|http://api.kha.tech]]
 * [[API package descriptions|Apis]]
   * [[kha]]
