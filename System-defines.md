@@ -3,11 +3,6 @@ System defines help us write platform specific code while still using one code-b
 To get a target language, regular #if js/cpp/cs/... will work
 
 To get a target platform, use #if kha_windows/kha_html5/kha_ios/...
-* `#if kha_windows`
-* `#if kha_linux`
-* `#if kha_html5`
-* `#if kha_ios`
-* `#if kha_android`
 
 The HTML5 and Android targets exist for two different target languages. If necessary
 you can combine the language and platform defines to differentiate the targets. There's also
