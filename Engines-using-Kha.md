@@ -1,6 +1,7 @@
 In addition to making games Kha has been used as well for a few game engines.
 So if Kha is still too low level for you, or you are used to another engine check our list and you may find one that fits your needs. [Sorted by last update](https://try.haxe.org/#58445).
 
+- [Foundry2D](https://github.com/foundry2D/foundry2d) 2D game engine made with ease of use and performance in mind.
 - [Armory](https://github.com/armory3d/armory): 3D game engine that integrates into Blender.
 - [Rice2D](https://github.com/BlackGoku36/Rice2D): Data-driven 2D game engine
 - [Khawy](https://github.com/juakob/khawy): 2D and some 3D framework inspire in Flixel
