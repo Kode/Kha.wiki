@@ -26,6 +26,7 @@ So if Kha is still too low level for you, or you are used to another engine chec
 
 ## Engine examples
 - [Armory Examples](https://github.com/armory3d/armory_examples): Examples for Armory SDK
+- [Foundry Examples](https://github.com/Foundry2d-Templates): Examples and templates for Foundry 2D
 - [Gecko2D Examples](https://github.com/Nazariglez/Gecko2D/tree/master/examples): Examples for Gecko2D
 - [Sdg Showcase](https://github.com/RafaelOliveira/sdg-showcase): Showcase for Sdg
 - [Sdg Samples](https://github.com/RafaelOliveira/sdg-samples): Sdg samples
