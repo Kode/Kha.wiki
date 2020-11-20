@@ -10,6 +10,6 @@ gets the best out of every target, supporting super fast 2D graphics just as wel
 The main development is held by [Robert Konrad](http://tech.ktxsoftware.com/)
 
 Things you can do now:
-* Why not following me on [Twitter](https://twitter.com/robdangerous)?
+* Why not follow me on [Twitter](https://twitter.com/robdangerous)?
 * You can check out the [examples](https://github.com/KTXSoftware/Kha/wiki/Examples)!
 * Also why not reading the [wiki](https://github.com/KTXSoftware/Kha/wiki/)?
