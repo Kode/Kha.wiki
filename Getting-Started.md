@@ -5,7 +5,7 @@ Kha supports multiple workflows:
 * [Kode Studio](#kode-studio)
 * [Git](#git)
 
-Using Kode Studio is the easiest way of getting started with Kha, followed by the haxelib workflow. Using git is more robust and recommended when starting an actual project with Kha.
+Using Kode Studio is the easiest way of getting started with Kha. Using git is more robust and recommended when starting an actual project with Kha.
 
 # Kode Studio
 
