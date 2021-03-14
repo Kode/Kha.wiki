@@ -13,6 +13,7 @@ sudo apt install mesa-common-dev
 sudo apt install libgl-dev
 sudo apt install libxcursor-dev
 sudo apt install libvulkan-dev
+sudo apt install libudev-dev
 ```
 
 For Fedora and similar based systems:
