@@ -1,3 +1,0 @@
-When you compile for Flash, you can debug your projects directly in FlashDevelop.
-
-The Flash target makes use of the new hardware accelerated Stage3D APIs and can therefore run games much faster than what was previously possible with Flash. And while it is en vogue to release HTML5 games, Kha offers you the very practical option to provide your users with a fast Flash fallback version in the likely case that some of them still use old browsers.
