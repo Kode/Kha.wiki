@@ -32,7 +32,6 @@
   * [[Hashlink]]
   * [[Raspberry Pi]]
   * [[Tizen]]
-  * [[Flash]]
   * [[Node.js]]
   * [[Unity]]
   * [[PlayStation Mobile]]
