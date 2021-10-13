@@ -103,14 +103,17 @@ project.addCDefine('SOME_DEFINE=1');
 
 ## Register callbacks for build events
 
-khafiles can react to specific events during the build process.
+khafiles can react to specific events during the build process:
 
 ```js
 callbacks.preAssetConversion = () => { };
 callbacks.preShaderCompilation = () => { };
 callbacks.preHaxeCompilation = () => { };
 callbacks.postHaxeCompilation = () => { };
+callbacks.postHaxeRecompilation = () => { };
 callbacks.postCppCompilation = () => { };
+callbacks.postAssetReexporting = (filePath: string) => { },
+callbacks.onFailure = (error: any) => { };
 ```
 
 ## Set specific options for the HTML5 target
