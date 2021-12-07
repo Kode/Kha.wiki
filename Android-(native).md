@@ -79,7 +79,7 @@ To execute `android-native`-specific code you can use [conditional compilation](
 // For other platforms
 #end
 // Beware, this is separated flag for android java backend:
-#if kha_android
+#if kha_android && !kha_android_native
 // This code will be discarded by android-native builds
 #end
 ```
