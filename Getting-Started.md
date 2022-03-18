@@ -81,7 +81,7 @@ If you want to update the Kha submodule in your repository follow this procedure
 
 <pre>
 cd Kha
-git pull origin master
+git pull origin main
 git submodule update --init --recursive
 </pre>
 
