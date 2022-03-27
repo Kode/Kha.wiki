@@ -1,6 +1,6 @@
 # Installation
 
-* Download latest [Android Studio](https://developer.android.com/studio).
+* Download latest [Android Studio](https://bit.ly/3NqB5Tm).
 * Install it (Android SDK and latest SDK Platform / Build Tools will be installed automatically). You can skip emulator virtual device download in custom mode installation if you only want to test on real device.
 * After (or before) installation finished, build your project to `android-native` in Kode Studio, other IDE or with `node Kha/make android-native`.
 * Now show Android Studio back, click `Open project` and open `MyProject/build/android-native-build/ProjectName/` folder in it. Android Studio will start downloading Gradle. Wait for completion.
