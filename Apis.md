@@ -1,6 +1,6 @@
 [Complete API docs](http://api.kha.tech)
 
-# graphics libs
+## graphics libs
 
 * G1 is software rendering, one pixel at a time
 * G2 is basic 2d rendering
