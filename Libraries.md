@@ -1,7 +1,7 @@
 ### Using Libraries
 Libraries have to be added in your project's khafile.js:
 
-```json
+```js
 project.addLibrary("Kha2D");
 project.addLibrary("zui");
 ```
