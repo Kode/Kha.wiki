@@ -52,12 +52,15 @@ Even the Haxe compiler itself is just a submodule.
 If you want to add Kha as a submodule for your git project just use
 <pre lang="bash">
 git submodule add https://github.com/Kode/Kha
-git submodule update --init --recursive
+git submodule update --init
+Kha/get_dlc
 </pre>
 
 You can also clone the [Empty project](https://github.com/Kha-Samples/Empty) and start from it - but make sure to update Kha afterwards (see below).
 <pre lang="bash">
-git clone --recursive https://github.com/Kha-Samples/Empty.git
+git clone https://github.com/Kha-Samples/Empty.git
+git submodule update --init
+Kha/get_dlc
 </pre>
 
 ***Using Kha from one place***
@@ -82,16 +85,18 @@ If you want to update the Kha submodule in your repository follow this procedure
 <pre>
 cd Kha
 git pull origin main
-git submodule update --init --recursive
+get_dlc
 </pre>
 
-You can alternatively use a shortcut to update each submodule to the latest commit on its respective branch:
+You can alternatively update each submodule to the latest commit on its respective branch:
 
 <pre>
-git submodule update --init --recursive --remote
+cd Kha
+git pull origin main
+get_dlc_dangerously
 </pre>
 
-Note that due to the --remote parameter this is slightly different to the previous procedure - you will get the very latest version of every submodule within Kha itself instead of the versions Kha is pointing to. This can in rare cases break Kha when you get a module which was recently updated but not yet tested within Kha but most of the time Kha points to the latest revisions of all of its submodules anyway.
+This can in rare cases break Kha when you get a module which was recently updated but not yet tested within Kha but most of the time Kha points to the latest revisions of all of its submodules anyway.
 
 As a general safety measure please consider running `git status` in your Kha directory to see what's going on. This will also show when Kha's submodules are at different revisions than the ones Kha points to.
 
@@ -102,7 +107,8 @@ These are steps on using Kha from one directory & then pointing to it within Kod
 * Point your command line/terminal to your chosen folder
 * Input this:
 <pre lang="bash">
-git clone --recursive https://github.com/Kode/Kha.git
+git clone https://github.com/Kode/Kha.git
+Kha/get_dlc
 </pre>
 * Within [**Kode Studio**](https://github.com/Kode/KodeStudio), go to `Preferences > Settings`
 * Type in the path to where Kha has been installed. Example:
