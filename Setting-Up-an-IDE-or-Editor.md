@@ -1,10 +1,7 @@
 ## Setting Up Your Development Environment
 
-### Setting up Kode Studio
-[Kode Studio](https://github.com/KTXSoftware/KodeStudio/releases) is tailor made for Kha, no setup needed.
-
 ### Setting up Visual Studio Code
-[Visual Studio Code](https://code.visualstudio.com) can be used by installing the [Kha Extension Pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack). Some details aside this results in a setup identical to Kode Studio.
+[Visual Studio Code](https://code.visualstudio.com) can be used by installing the [Kha Extension Pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack). This is the recommended setup and Kha-projects can just be opened directly.
 
 ### Setting up HaxeDevelop
 You can not create Kha projects right within [HaxeDevelop](http://haxedevelop.org) but if you run khamake
