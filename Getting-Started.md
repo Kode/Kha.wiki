@@ -1,5 +1,3 @@
-## Getting Started
-
 To use Kha you need to install [git](http://git-scm.com) and [node](http://nodejs.org) (v8.9+). Once those are installed you can use Kha any way you want but the easiest option to get started is Visual Studio Code.
 
 # Visual Studio Code
