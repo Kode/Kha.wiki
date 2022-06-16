@@ -39,9 +39,9 @@ git submodule update --init
 Kha/get_dlc
 </pre>
 
-***Updating Kha***
+# Updating Kha
 
-If you want to update the Kha submodule in your repository follow this procedure:
+If you want to update Kha follow this procedure:
 
 <pre>
 cd Kha
