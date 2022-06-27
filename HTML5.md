@@ -22,49 +22,55 @@ Mobile browsers and Chrome similarly block audio playback until a first event ge
 
 # Full-page canvas
 
-To make a dynamic resizable canvas you can use the following code before the `System.init` call:
+To make a dynamic resizable canvas, that will fill full window, you need to disable kha resizing logic with define in `khafile.js`:
+```js
+project.addDefine('kha_html5_disable_automatic_size_adjust');
+```
+And then call the following `setFullWindowCanvas` function before `System.start` call:
 
 ```haxe
 import kha.System;
-import kha.Window;
 #if kha_html5
-import kha.Macros;
-import js.html.CanvasElement;
 import js.Browser.document;
 import js.Browser.window;
+import js.html.CanvasElement;
+import kha.Macros;
 #end
 
 class Main {
-
-	static function main():Void {
+	public static function main() {
 		setFullWindowCanvas();
-
-		System.start({title: "New Project", width: 800, height: 600}, init);
+		System.start({title: "Project", width: 600, height: 800}, window -> {
+			// Your code
+		});
 	}
-
-	static function init(window:Window):Void {} //Your code
 
 	static function setFullWindowCanvas():Void {
 		#if kha_html5
-		//make html5 canvas resizable
 		document.documentElement.style.padding = "0";
 		document.documentElement.style.margin = "0";
 		document.body.style.padding = "0";
 		document.body.style.margin = "0";
-		var canvas:CanvasElement = cast document.getElementById(Macros.canvasId());
+		final canvas:CanvasElement = cast document.getElementById(Macros.canvasId());
 		canvas.style.display = "block";
-
-		var resize = function() {
-			canvas.width = Std.int(window.innerWidth * window.devicePixelRatio);
-			canvas.height = Std.int(window.innerHeight * window.devicePixelRatio);
-			canvas.style.width = document.documentElement.clientWidth + "px";
-			canvas.style.height = document.documentElement.clientHeight + "px";
+		final resize = function() {
+			var w = document.documentElement.clientWidth;
+			var h = document.documentElement.clientHeight;
+			if (w == 0 || h == 0) {
+				w = window.innerWidth;
+				h = window.innerHeight;
+			}
+			canvas.width = Std.int(w * window.devicePixelRatio);
+			canvas.height = Std.int(h * window.devicePixelRatio);
+			if (canvas.style.width == "") {
+				canvas.style.width = "100%";
+				canvas.style.height = "100%";
+			}
 		}
 		window.onresize = resize;
 		resize();
 		#end
 	}
-
 }
 ```
 
