@@ -13,6 +13,7 @@
 * [Live Game by Skyler Parr](https://www.youtube.com/playlist?list=PL6F_5y-xGOqP8ZhKe3zvJEZbs7ar1TKJ6)
 
 ### Robert's Video Collection
+* [Kha v HTML5](https://www.youtube.com/watch?v=KfBzlzvt8RU) (HaxeUp 2019 Talk)
 * ~~[Kha & OpenFL](https://www.youtube.com/watch?v=yJMwTOtRU8g) (Haxe Summit 2018 Talk)~~
 * ~~[Code Along with Kha](https://www.youtube.com/watch?v=Yj11-ybVABA) (Haxe Summit 2018 Workshop)~~
 * [Kha Forever](https://www.youtube.com/watch?v=fkMMVysouDI) (Haxe Summit 2017 Talk)
