@@ -2,7 +2,7 @@ Feel welcome to showcase your Kha powered games!
 
 [![Floyds Puzzle](https://github.com/mio-edition/floyds-puzzle/blob/master/support/google-play/feature.png)](https://github.com/mio-edition/floyds-puzzle)
 
-[![Utilizer Deluxe](https://i.imgur.com/hLTvpvi.png)](http://anegmetex.com/games/utilizer-deluxe/)
+[![Utilizer Deluxe](https://i3.ytimg.com/vi/2jrkzn_5bX0/maxresdefault.jpg)](http://anegmetex.com/games/utilizer-deluxe/)
 
 [![Tankzors Lux](https://i.imgur.com/hlmfcDW.png)](https://github.com/Tankzors/Builds)
 
@@ -12,8 +12,8 @@ Feel welcome to showcase your Kha powered games!
 
 [![Castle Siege](http://luboslenco.com/castlesiege/images/header.png)](http://luboslenco.com/castlesiege/)
 
-[![Kitten Crusher](https://lewislepton.com/assets/images/game/kittencrusher/gallery/kc00.png)](https://lewislepton.com/game/kittencrusher/)
+~~[![Kitten Crusher](https://lewislepton.com/assets/images/game/kittencrusher/gallery/kc00.png)](https://lewislepton.com/game/kittencrusher/)~~
 
-[![OTO](https://lewislepton.com/assets/images/game/otogamejam/gallery/oto00.png)](https://lewislepton.com/game/otogamejam/)
+~~[![OTO](https://lewislepton.com/assets/images/game/otogamejam/gallery/oto00.png)](https://lewislepton.com/game/otogamejam/)~~
   
 [A list with others games made with Kha](https://github.com/RafaelOliveira/GamesMadeWithKha)
