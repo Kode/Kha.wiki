@@ -112,7 +112,8 @@ callbacks.preHaxeCompilation = () => { };
 callbacks.postHaxeCompilation = () => { };
 callbacks.postHaxeRecompilation = () => { };
 callbacks.postCppCompilation = () => { };
-callbacks.postAssetReexporting = (filePath: string) => { },
+callbacks.postAssetReexporting = (filePath: string) => { };
+callbacks.postBuild = () => { };
 callbacks.onFailure = (error: any) => { };
 ```
 
