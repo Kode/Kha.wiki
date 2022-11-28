@@ -4,7 +4,7 @@
 [Visual Studio Code](https://code.visualstudio.com) can be used by installing the [Kha Extension Pack](https://marketplace.visualstudio.com/items?itemName=kodetech.kha-extension-pack). This is the recommended setup and Kha-projects can just be opened directly.
 
 ### Setting up HaxeDevelop
-You can not create Kha projects right within [HaxeDevelop](http://haxedevelop.org) but if you run khamake
+You can not create Kha projects right within [HaxeDevelop](https://github.com/fdorg/flashdevelop) but if you run khamake
 it will create a HaxeDevelop project inside the build subdirectory of your project for your chosen target
 system. Load it into HaxeDevelop and you're ready to go.
 
