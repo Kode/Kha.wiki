@@ -9,7 +9,7 @@
 * One API for all platforms!
 * Support for VR technology (W.I.P).
 * Networking multiplayer support (W.I.P).
-* Dedicated IDE : Kode Studio.
+* IDE support for VSCode thanks to the [Kha Extension Pack](https://github.com/Kode/vscode-kha-extension-pack).
 
 ### Supported platforms
 * HTML5 (WebGL 2, WebGL and canvas)
