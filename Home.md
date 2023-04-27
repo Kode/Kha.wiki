@@ -48,7 +48,7 @@ Kha is a low level SDK for building games and media applications in a portable w
       * [[WebGL]]
       * [[Canvas]]
       * [[Stage3D]]
-    * [[Documentation|https://kha.tech/api/]]
+    * [[Documentation|http://api.kha.tech]]
     * [[API package descriptions|APIs]]
       * [[kha]]
       * [[kha.audio1]]
