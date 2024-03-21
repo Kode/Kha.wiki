@@ -2,7 +2,7 @@ Feel welcome to showcase your Kha powered games!
 
 [![Floyds Puzzle](https://github.com/mio-edition/floyds-puzzle/blob/master/support/google-play/feature.png)](https://github.com/mio-edition/floyds-puzzle)
 
-[![Utilizer Deluxe](https://i3.ytimg.com/vi/2jrkzn_5bX0/maxresdefault.jpg)](http://anegmetex.com/games/utilizer-deluxe/)
+[![Utilizer Deluxe](https://i3.ytimg.com/vi/2jrkzn_5bX0/maxresdefault.jpg)](http://olegantipov.com/games/utilizer-deluxe/)
 
 [![Tankzors Lux](https://i.imgur.com/hlmfcDW.png)](https://github.com/Tankzors/Builds)
 
