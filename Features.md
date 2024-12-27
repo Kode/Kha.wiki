@@ -7,7 +7,7 @@
 * Kha apps can also be compiled to C# or Java libraries
 * Flexible and robust backend system. Adding your own takes little effort and is straight forward.
 * One API for all platforms!
-* Support for VR technology (W.I.P).
+* Support for VR technology (mostly complete, and needs more testing)
 * Networking multiplayer support (W.I.P).
 * IDE support for VSCode thanks to the [Kha Extension Pack](https://github.com/Kode/vscode-kha-extension-pack).
 
@@ -22,7 +22,9 @@
 * tvOS
 * Raspberry Pi
 * PlayStation 4
+* Playstation 5
 * Xbox One
+* Xbox Series S/X
 * Nintendo Switch
 * Tizen
 * Flash
