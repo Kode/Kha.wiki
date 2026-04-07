@@ -125,22 +125,15 @@ project.targetOptions.html5.scriptName = 'my-custom-script-name';
 project.targetOptions.html5.webgl = false;
 ```
 
-## Set specific options for the flash target
-```js
-project.targetOptions.flash.swfVersion = 11.6;
-project.targetOptions.flash.framerate = 42;
-project.targetOptions.flash.stageBackground = 'ff0000';
-```
-
-## Set the initial window size in flash and html5
+## Set the initial window size in HTML5
 ```js
 project.windowOptions.width = 1366;
 project.windowOptions.height = 768;
 ```
 
-## Set specific options for the android-native target
+## Set specific options for the Android target
 ```js
-const android = project.targetOptions.android_native;
+const android = project.targetOptions.android;
 android.package = 'com.example.app';
 android.versionCode = 1;
 android.versionName = '1.0';
@@ -158,16 +151,6 @@ android.buildGradlePath = 'data/android/app/build.gradle';
 android.proguardRulesPath = 'data/android/app/proguard-rules.pro';
 // for files in Android Studio project-level dir
 android.customFilesPath = 'data/android/files';
-```
-
-## Set specific options for the android (Java) target
-```js
-project.targetOptions.android.package = 'com.example.app';
-// https://developer.android.com/guide/topics/manifest/activity-element.html#screen
-project.targetOptions.android.screenOrientation = 'portrait';
-project.targetOptions.android.permissions = ['android.permission.INTERNET'];
-// https://developer.android.com/guide/topics/manifest/manifest-element#install
-project.targetOptions.android.installLocation = "auto";
 ```
 
 ## Set specific options for the iOS target
